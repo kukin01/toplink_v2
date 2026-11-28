@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useCallback } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -14,7 +14,17 @@ import Partners from "@/components/Partners";
 import ChooseUs from "@/components/ChooseUs";
 import FAQ from "@/components/FAQ";
 import { BriefcaseBusiness } from "lucide-react";
-import GlobeDemo from "@/components/globe-demo";
+import dynamic from "next/dynamic"
+
+const EastAfricaMap = dynamic(
+  () => import("@/components/EastAfricaMap"),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="h-full w-full bg-[#030912]" />
+    ),
+  }
+);
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -128,7 +138,7 @@ export default function Home() {
     },
     { scope: container }
   );
-  const animateGlobe = () => {
+  const animateGlobe = useCallback(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       gsap.set(".globe-slide", { y: 0 });
       return;
@@ -139,12 +149,12 @@ export default function Home() {
       { y: 100 },
       {
         y: 0,
-        duration: 2.,
+        duration: 2,
         ease: "power3.out",
         overwrite: "auto",
       }
     );
-  };
+  }, []);
 
   return (
     <main
@@ -155,7 +165,7 @@ export default function Home() {
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
           <div className="absolute right-0 top-1/2 h-162.5 w-162.5 -translate-y-1/2 translate-x-[48%] sm:h-[750px] sm:w-[750px] sm:translate-x-[42%] lg:h-[900px] lg:w-[900px] lg:translate-x-[38%]">
             <div className="globe-slide h-full w-full">
-              <GlobeDemo onReady={animateGlobe}/>
+              <EastAfricaMap onReady={animateGlobe} />
             </div>
           </div>
         </div>

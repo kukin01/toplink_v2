@@ -1,6 +1,156 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+@import "leaflet/dist/leaflet.css";
+
+
+.kigali-map .leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #030912;
+}
+.kigali-map-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #030912;
+}
+
+.kigali-map {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 420px;
+  background: #030912;
+}
+
+.kigali-map .leaflet-tile {
+  filter: brightness(0.82) saturate(0.8);
+}
+
+.kigali-map .leaflet-marker-pane {
+  z-index: 650;
+}
+.kigali-map .leaflet-marker-pane {
+  z-index: 650;
+}
+
+.kigali-marker-wrapper {
+  background: transparent !important;
+  border: none !important;
+}
+
+.kigali-map-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 400;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 55% 48%,
+      transparent 25%,
+      rgba(3, 9, 18, 0.12) 65%,
+      #030912 100%
+    ),
+    linear-gradient(
+      90deg,
+      #030912 0%,
+      transparent 28%,
+      transparent 78%,
+      #030912 100%
+    );
+}
+
+.kigali-map-coordinate {
+  position: absolute;
+  top: 7%;
+  right: 8%;
+  z-index: 700;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  pointer-events: none;
+}
+
+.kigali-map-coordinate-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffc400;
+  box-shadow: 0 0 12px #ffc400;
+}
+
+.kigali-marker {
+  position: relative;
+  width: 110px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.kigali-marker-core {
+  position: absolute;
+  top: 0;
+  left: 43px;
+  z-index: 3;
+  width: 24px;
+  height: 32px;
+  filter: drop-shadow(0 0 10px rgba(255, 196, 0, 0.9));
+}
+
+.kigali-marker-core svg {
+  width: 100%;
+  height: 100%;
+}
+
+.kigali-marker-pulse {
+  position: absolute;
+  top: 16px;
+  left: 31px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 196, 0, 0.8);
+  border-radius: 50%;
+  animation: kigali-pulse 2.8s ease-out infinite;
+}
+
+.kigali-marker-pulse.delay {
+  animation-delay: 1.4s;
+}
+
+.kigali-marker-label {
+  position: absolute;
+  top: 51px;
+  left: 0;
+  width: 110px;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-align: center;
+  text-shadow: 0 0 12px rgba(255, 196, 0, 0.7);
+}
+
+@keyframes kigali-pulse {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
 
 @custom-variant dark (&:is(.dark *));
 

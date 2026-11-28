@@ -1,10 +1,10 @@
-
 import type { Metadata } from "next";
 import { Inter, Karla, Poppins } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/navbar";
 import { Suspense } from "react";
+import "leaflet/dist/leaflet.css";
 
 const inter = Inter({
   subsets: ["latin"],

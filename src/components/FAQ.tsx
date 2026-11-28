@@ -73,9 +73,9 @@ export default function FAQ() {
                   className="flex w-full items-center justify-between gap-6 py-5 text-left"
                 >
                   <span className="flex items-start gap-5">
-                    <span className="pt-1 font-inter text-xs font-semibold text-[#E5AD00]">
+                    {/* <span className="pt-1 font-inter text-xs font-semibold text-[#E5AD00]">
                       0{index + 1}
-                    </span>
+                    </span> */}
 
                     <span className="font-karla text-lg font-semibold leading-snug sm:text-xl">
                       {item.qn}
