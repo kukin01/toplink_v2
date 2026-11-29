@@ -14,6 +14,7 @@ import ChooseUs from "@/components/ChooseUs";
 import FAQ from "@/components/FAQ";
 import { BriefcaseBusiness } from "lucide-react";
 import dynamic from "next/dynamic";
+import Testimonials from "@/components/Testimonials";
 
 const EastAfricaMap = dynamic(
   () => import("@/components/EastAfricaMap"),
@@ -253,6 +254,10 @@ export default function Home() {
 
       <div className="reveal w-full">
         <PricingSection />
+      </div>
+      
+      <div className="w-full">
+        <Testimonials />
       </div>
 
       <div className="w-full">
