@@ -118,7 +118,7 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
     <div className="kigali-map-shell">
       <MapContainer
         center={[-1.9441, 30.0619]}
-        zoom={7.25}
+        zoom={8.25}
         zoomSnap={0.25}
         zoomControl={false}
         scrollWheelZoom={false}
@@ -128,7 +128,7 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
         style={{ width: "100%", height: "100%", minHeight:"420px" }}
       >
         <TileLayer
-          url={`https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}{r}.png?key=${encodeURIComponent(cartoKey ?? "")}`}
+          url={`https://basemaps.cartocdn.com/rastertiles/dark_nolabels/{z}/{x}/{y}{r}.png?key=${encodeURIComponent(cartoKey ?? "")}`}
           maxZoom={20}
           eventHandlers={{
             tileerror: () => {
@@ -146,7 +146,7 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
             data={rwandaData}
             style={{
               color:"#FFC400",
-              weight: 3,
+              weight: 0.5,
               opacity: 1,
               fillColor: "#FFC400",
               fillOpacity: 0.12
