@@ -147,12 +147,14 @@ export default function Testimonials() {
         </p>
       </div>
 
-      <div className="testimonial-marquee">
-        <div className="testimonial-track">
+      <div className="testimonial-marquee w-full overflow-hidden">
+        <div className="testimonial-track flex w-max items-start gap-4">
           {[...testimonials, ...testimonials].map((testimonial, index) => (
             <div
               key={`${testimonial.name}-${index}`}
               aria-hidden={index >= testimonials.length}
+              className="shrink-0"
+              inert={index>=testimonials.length}
             >
               <TestimonialCard testimonial={testimonial} />
             </div>

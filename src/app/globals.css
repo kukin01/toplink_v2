@@ -6,6 +6,8 @@
 
 /* Testimonials marquee */
 .testimonial-marquee {
+  display: block;
+  position: relative;
   width: 100%;
   overflow: hidden;
   -webkit-mask-image: linear-gradient(
@@ -25,11 +27,17 @@
 }
 
 .testimonial-track {
-  display: flex;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
   width: max-content;
   gap: 16px;
   animation: testimonial-scroll 45s linear infinite;
   will-change: transform;
+}
+
+.testimonial-track > div {
+  flex: 0 0 auto;
 }
 
 .testimonial-marquee:has(button:hover) .testimonial-track,
@@ -52,7 +60,6 @@
     animation: none;
   }
 }
-
 
 .kigali-map .leaflet-container {
   width: 100%;
