@@ -29,7 +29,6 @@ export default function Partners() {
       const cards = gsap.utils.toArray<HTMLElement>(".partner-card", grid);
       const mid = (cards.length - 1) / 2;
 
-      // Middle cards on top, like a fanned deck
       cards.forEach((card, i) => {
         gsap.set(card, { zIndex: Math.round(10 - Math.abs(i - mid) * 2) });
       });
@@ -37,7 +36,6 @@ export default function Partners() {
       gsap.fromTo(
         cards,
         {
-          // Start stacked at the grid's center, slightly fanned so every card is visible
           x: (i, el: HTMLElement) => {
             const gridCenter = grid.offsetWidth / 2;
             const cardCenter = el.offsetLeft + el.offsetWidth / 2;
@@ -49,11 +47,11 @@ export default function Partners() {
           ease: "power3.out",
           stagger: 0.06,
           scrollTrigger: {
-            trigger: grid,          // trigger on the cards, not the section
-            start: "top 90%",       // cards just entering the viewport
-            end: "top 40%",         // finished once they're well into view
+            trigger: grid,          
+            start: "top 90%",       
+            end: "top 20%",         
             scrub: 1,
-            invalidateOnRefresh: true, // re-measure after layout/fonts/images settle
+            invalidateOnRefresh: true, 
           },
         }
       );
