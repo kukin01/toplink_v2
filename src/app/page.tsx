@@ -162,7 +162,7 @@ export default function Home() {
         </div>
 
         <div className="absolute inset-0 flex items-center px-5 sm:px-8 lg:px-12">
-          <div className="mx-auto flex w-full max-w-5xl flex-col items-start gap-6 sm:gap-7">
+          <div className="mx-auto flex w-full max-w-5xl flex-col items-start gap-1 sm:gap-2">
             <div className="hero-title">
               <p className="hero-copy mb-2 w-2/3 text-[13px] leading-relaxed tracking-[0.12em] text-white/65">
                 [a kigali studio that designs, develop and bring to market your business]
