@@ -94,6 +94,11 @@ function KigaliMarker() {
 export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
   const cartoKey = process.env.NEXT_PUBLIC_CARTO_KEY;
   const [rwandaData, setRwandaData] = useState<any>(null);
+  const [mapKey, setMapKey] = useState(0);
+
+  useEffect(()=>{
+    setMapKey((currentKey)=>currentKey +1)
+  }, [])
 
   useEffect(() => {
     if (!cartoKey) {
@@ -117,6 +122,7 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
   return (
     <div className="kigali-map-shell">
       <MapContainer
+        key={mapKey}
         center={[-1.9441, 30.0619]}
         zoom={8.25}
         zoomSnap={0.25}

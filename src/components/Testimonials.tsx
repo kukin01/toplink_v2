@@ -159,56 +159,6 @@ export default function Testimonials() {
           ))}
         </div>
       </div>
-
-      <style jsx>{`
-        .testimonial-marquee {
-          width: 100%;
-          overflow: hidden;
-          -webkit-mask-image: linear-gradient(
-            to right,
-            transparent,
-            black 5%,
-            black 95%,
-            transparent
-          );
-          mask-image: linear-gradient(
-            to right,
-            transparent,
-            black 5%,
-            black 95%,
-            transparent
-          );
-        }
-
-        .testimonial-track {
-          display: flex;
-          width: max-content;
-          gap: 16px;
-          animation: testimonial-scroll 45s linear infinite;
-          will-change: transform;
-        }
-
-        .testimonial-marquee:has(button:hover) .testimonial-track,
-        .testimonial-marquee:has(button:focus-visible) .testimonial-track {
-          animation-play-state: paused;
-        }
-
-        @keyframes testimonial-scroll {
-          from {
-            transform: translateX(0);
-          }
-
-          to {
-            transform: translateX(-50%);
-          }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-          .testimonial-track {
-            animation: none;
-          }
-        }
-      `}</style>
     </section>
   );
 }
