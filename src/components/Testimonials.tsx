@@ -7,23 +7,28 @@ const testimonials = [
   {
     name: "Ihimbazwe Aime Thierry",
     review: "Good services!",
+    time: "2 years ago"
   },
   {
     name: "Uwayo Nziza Ines",
     review: "They are the best for real. I highly recommend.",
+    time: "2 years ago"
   },
   {
     name: "Uwase Aimee Pascaline",
     review: "Fabulous service. Will definitely work with them again.",
+    time: "2 years ago"
   },
   {
     name: "Shema Adrien",
     review: "Amazing team and good Services!",
+    time: "2 years ago"
   },
   {
     name: "FAB ECO-TOURS LTD",
     review:
       "Working with TopLink Digital was an absolute game-changer for our company! They did an amazing job creating our website. The team was professional, responsive, and truly exceeded our expectations. Highly recommend their services!",
+    time: "2 years ago"
   },
 ];
 
@@ -120,7 +125,7 @@ function TestimonialCard({
             {testimonial.name}
           </h3>
           <p className="mt-1 text-xs text-white/40">
-            Toplink Digital client
+            {testimonial.time}
           </p>
         </div>
 
