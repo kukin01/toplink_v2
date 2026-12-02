@@ -12,9 +12,11 @@ import Portfolio from "@/components/Portfolio";
 import Partners from "@/components/Partners";
 import ChooseUs from "@/components/ChooseUs";
 import FAQ from "@/components/FAQ";
+import ContactStepperModal from "@/components/ContactStepperModal";
 import { BriefcaseBusiness } from "lucide-react";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/Testimonials";
+import { ArrowUpRight } from "lucide-react";
 
 const EastAfricaMap = dynamic(
   () => import("@/components/EastAfricaMap"),
@@ -152,49 +154,74 @@ export default function Home() {
       ref={container}
       className="flex flex-col items-center justify-center overflow-hidden"
     >
-      <section className="hero-section relative h-[svh] min-h-176 w-full overflow-hidden bg-[#030912] md:h-screen md:min-h-176">
+      <section className="hero-section relative h-[100svh] min-h-[44rem] w-full overflow-hidden bg-[#030912] md:h-screen">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-          <div className="absolute right-0 top-1/2 h-162.5 w-162.5 -translate-y-1/2 translate-x-[48%] sm:h-[750px] sm:w-[750px] sm:translate-x-[42%] lg:h-[900px] lg:w-[900px] lg:translate-x-[38%]">
+          <div className="absolute right-0 top-1/2 h-162.5 w-162.5 -translate-y-1/2 translate-x-[48%] sm:h-[850px] sm:w-[850px] sm:translate-x-[35%] lg:h-[1050px] lg:w-[1050px] lg:translate-x-[30%]">
             <div className="globe-slide h-full w-full">
               <EastAfricaMap onReady={animateGlobe} />
             </div>
           </div>
         </div>
+        <div className="absolute inset-0 z-10 flex items-center px-5 sm:px-8 lg:px-12">
+          <div className="mx-auto w-full max-w-6xl">
+            <div className="max-w-[740px]">
+              <div className="hero-title">
+                <p className="hero-copy mb-3 max-w-md text-xs leading-relaxed tracking-[0.08em] text-white/60 sm:text-sm">
+                  [a kigali studio that designs, develops and brings your
+                  business to market]
+                </p>
 
-        <div className="absolute inset-0 flex items-center px-5 sm:px-8 lg:px-12">
-          <div className="mx-auto flex w-full max-w-5xl flex-col items-start gap-1 sm:gap-2">
-            <div className="hero-title">
-              <p className="hero-copy mb-2 w-2/3 text-[13px] leading-relaxed tracking-[0.12em] text-white/65">
-                [a kigali studio that designs, develop and bring to market your business]
-              </p>
+                <h1 className="hero-word text-[clamp(3.5rem,8vw,8rem)] font-bold uppercase leading-[0.85] tracking-[-0.075em] text-white">
+                  Brand
+                </h1>
+              </div>
+              <div className="relative z-10 flex w-full max-w-[680px] flex-col items-start">
+                <h2 className="grid grid-cols-[max-content_max-content] items-start gap-x-3 text-left font-bold uppercase leading-[0.85] tracking-[-0.075em] text-white sm:gap-x-6">
+                  <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)] text-[#FFC400]">
+                    From
+                  </span>
+                  <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)]">
+                    First
+                  </span>
+                  <span className="relative mt-3 block min-h-[4.5rem] w-0">
+                    <span className="hero-copy absolute left-0 top-0 w-[15rem] whitespace-normal text-xs font-normal normal-case leading-relaxed tracking-[0.08em] text-white/65 sm:text-sm">
+                      Bring your ideas to life and build the digital presence
+                      to compete and lead in your market.
+                    </span>
+                  </span>
+                  <span className="hero-word text-[clamp(2.8rem,5.2vw,5.6rem)]">
+                    Contact
+                  </span>
+                </h2>
+              </div>
+              <div className="hero-copy mt-8 flex flex-wrap items-center gap-4">
+                <ContactStepperModal
+                  trigger={
+                    <button
+                      type="button"
+                      className="group flex items-center gap-2 rounded-full bg-[#FFC400] px-5 py-2.5 text-sm font-bold text-[#030912] cursor-pointer"
+                    >
+                      Start a project
 
-              <h1 className="hero-word text-[clamp(3.5rem,8vw,8rem)] font-bold uppercase leading-[0.85] tracking-[-0.075em] text-white">
-                Brand
-              </h1>
-            </div>
+                      <ArrowUpRight size={19}/>
+                    </button>
+                  }
+                />
 
-            <div className="relative z-10 flex w-full max-w-[680px] min-w-0 flex-col items-start">
-              <h1 className="grid grid-cols-[auto_auto] items-start gap-x-4 leading-[0.85] tracking-[-0.075em] text-left font-bold uppercase text-white sm:gap-x-6">
-                <span className="hero-word text-[clamp(3.5rem,6vw,6.2rem)] text-[#FFC400]">
-                  From
-                </span>
+                <Link
+                  href="/services"
+                  className="group flex items-center gap-3 text-sm font-semibold text-white/75 transition-colors hover:text-[#FFC400]"
+                >
+                  Explore our services
 
-                <span className="hero-word text-[clamp(3.5rem,6vw,6.2rem)]">
-                  First
-                </span>
-
-                <span className="hero-copy mt-3 max-w-[12.5rem] whitespace-normal text-[10px] font-normal normal-case leading-relaxed tracking-[0.12em] text-white/65 sm:text-xs">
-                  Bring your ideas to life and build the digital presence to compete and lead in your market.
-                </span>
-
-                <span className="hero-word text-[clamp(3rem,5.2vw,5.6rem)]">
-                  Contact
-                </span>
-              </h1>
+                  <span className="transition-transform duration-300 group-hover:translate-x-1">
+                    →
+                  </span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
-
         <div className="absolute bottom-8 left-1/2 z-20 -translate-x-1/2 md:bottom-15">
           <Link
             href="/portfolio"
@@ -212,19 +239,18 @@ export default function Home() {
           </Link>
         </div>
       </section>
-
       <div className="about grid w-full grid-cols-1 gap-8 bg-white p-6 md:grid-cols-2 md:gap-12 md:px-12 md:py-24">
-        <h1 className="about-title max-w-2xl text-3xl font-bold leading-tight tracking-tight text-[#030912] md:text-6xl">
+        <h2 className="about-title max-w-2xl text-3xl font-bold leading-none tracking-tight text-[#030912] md:text-6xl">
           We creatively bring your ideas into reality.
-        </h1>
+        </h2>
 
         <div className="flex max-w-xl flex-col items-start gap-6">
           <p className="about-item text-sm leading-relaxed text-gray-600 md:text-base">
-            We are a team of makers, thinkers, and problem-solvers dedicated to
-            bringing creative ideas into the real world with precision and heart.
-            We don&apos;t just build your website and walk away. We stay
-            responsible for what comes next: the marketing, the ads, the growth.
-            Brand, website and marketing, all in one place.
+            We are a team of makers, thinkers, and problem-solvers dedicated
+            to bringing creative ideas into the real world with precision
+            and heart. We don&apos;t just build your website and walk away.
+            We stay responsible for what comes next: the marketing, the ads,
+            the growth. Brand, website and marketing, all in one place.
           </p>
 
           <Link
@@ -235,31 +261,24 @@ export default function Home() {
           </Link>
         </div>
       </div>
-
-      <div className="">
+      <div className="w-full">
         <Services />
       </div>
-
       <div className="w-full">
         <Partners />
       </div>
-
       <div className="w-full">
         <Portfolio />
       </div>
-
       <div className="w-full">
         <ChooseUs />
       </div>
-
       <div className="reveal w-full">
         <PricingSection />
       </div>
-      
       <div className="w-full">
         <Testimonials />
       </div>
-
       <div className="w-full">
         <FAQ />
       </div>
