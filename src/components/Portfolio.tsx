@@ -10,28 +10,28 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const portfolio = [
   {
-    slug: "pictures-from-a-Far",
+    slug: "Biomasster",
     src: "/portfolio/port-1.png",
-    name: "Pictures from a Far",
-    category: "Featured Project",
-    description:
-      "A creative project showcasing thoughtful visual direction, composition, and design. Discover how the ideas come together to create a distinctive visual experience.",
-  },
-  {
-    slug: "biomasster",
-    src: "/portfolio/port-2(1).jpg",
     name: "Biomasster",
     category: "Featured Project",
     description:
-      "A selected project bringing creativity and visual communication together through a considered design approach.",
+      "Biomasster is a pellet cooking company setting out to prove that customer-centricity and enormaous positive impact can go hand-in-hand with financial profitability.",
   },
   {
-    slug: "yokigali",
-    src: "/portfolio/port-3.png",
+    slug: "Yokigali",
+    src: "/portfolio/port-2(1).jpg",
     name: "Yokigali",
     category: "Featured Project",
     description:
-      "A project highlighting our approach to creating engaging visual experiences through thoughtful design and purposeful execution.",
+      "A three-in-one wellness retreat featuring a cafe, a yoga studio and a bed & breakfast for travelers and locals.",
+  },
+  {
+    slug: "PEAL",
+    src: "/portfolio/port-3.png",
+    name: "PEAL",
+    category: "Featured Project",
+    description:
+      "A poultry company providing high-quality, affordable and halal-certified chicken products",
   },
 ];
 

@@ -18,41 +18,64 @@ const allCategories = [
 
 const projects = [
   {
-    name: "Pictures from a fal",
-    link: "https://picturesfromafar.rw",
-    categories,
-    src: "/portfolio/port-1.png",
-    description:
-      "A creative project showcasing thoughtful visual direction, composition, and design.",
-    layout: "large",
-  },
-  {
     name: "Biomasster",
     link: "https://biomassters.co",
     categories,
+    src: "/portfolio/port-1.png",
+    description:
+      "Biomasster is a pellet cooking company setting out to prove that customer-centricity and enormaous positive impact can go hand-in-hand with financial profitability.",
+    layout: "large",
+  },
+  {
+    name: "YoKigali",
+    link: "https://yokigali.com",
+    categories,
     src: "/portfolio/port-2(1).jpg",
     description:
-      "A project bringing visual communication and a considered design approach together.",
+      "A three-in-one wellness retreat featuring a cafe, a yoga studio and a bed & breakfast for travelers and locals.",
     layout: "small",
   },
   {
-    name: "Yokigali",
-    link: "https://yokigali.com",
+    name: "PEAL",
+    link: "https://peal.rw/cooko/",
     categories,
     src: "/portfolio/port-3.png",
     description:
-      "An engaging visual experience developed through creativity and purposeful execution.",
+      "A poultry company providing high-quality, affordable and halal-certified chicken products",
     layout: "small",
   },
   {
-    name: "Peal",
+    name: "Pictures from a far",
     link: "https://peal.rw/cooko/",
     categories,
     src: "/portfolio/port4(1).jpg",
-    description:
-      "A selected project that brings an idea to life through thoughtful creative execution.",
+    description: "an art gallery and eco-tour provider offering fine art prints and curated travel adventures in Rwand and East Africa.",
     layout: "large",
   },
+  {
+    name: "Wind Land Hotel",
+    link: "https://windland.windlandhotels.com",
+    categories,
+    src: "/portfolio/windlandhotels.jpg",
+    description: "A serene, user-friendly site showcasing lakeside luxury, cozy rooms, and premium services for relaxation",
+    layout: "small",
+  },
+  {
+    name: "Kigali Drive",
+    link: "https://kigalidrive.com",
+    categories,
+    src: "/portfolio/kigali-drive.jpg",
+    description: "A sleek, user-friendly site highlighting a diverse car rental fleet and a range of services to car renters in Kigali.",
+    layout: "large",
+  },
+  {
+    name: "Treks and tales safaris",
+    link: "https://treksandtales.com",
+    categories,
+    src: "/portfolio/trekstales.jpg",
+    description: "A visually captivating site showcasing a variety of safari packages, wildlife experiences, and travel services in East Africa.",
+    layout: "small",
+  }  
 ];
 
 export default function PortfolioPage() {
@@ -179,7 +202,13 @@ export default function PortfolioPage() {
                           ? "md:col-span-5 md:mt-28"
                           : index === 2
                             ? "md:col-span-5"
-                            : "md:col-span-7 md:mt-28"
+                            : index === 3
+                              ? "md:col-span-7 md:mt-28"
+                              : index === 4
+                                ? "md:col-span-5"
+                                : index === 5
+                                  ? "md:col-span-7 md:mt-28"
+                                  : "md:col-span-5"
                     }`}
                   >
                     <a

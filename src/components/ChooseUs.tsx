@@ -40,7 +40,7 @@ export default function ChooseUs() {
 
         {/* LEFT SIDE */}
         <div className="choose-reveal">
-          <h2 className="max-w-xl font-karla text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+          <h2 className="max-w-xl font-karla text-4xl font-bold leading-none tracking-tight sm:text-5xl lg:text-6xl">
             Good work starts with the right team.
           </h2>
 
@@ -53,7 +53,7 @@ export default function ChooseUs() {
               <p className="font-karla text-lg font-semibold text-white">
                 Years of experience
               </p>
-              <p className="mt-1 max-w-[220px] font-inter text-sm leading-relaxed text-white/60">
+              <p className="mt-1 max-w-55 text-sm leading-relaxed text-white/60">
                 Helping businesses build, connect, and grow.
               </p>
             </div>
