@@ -17,7 +17,6 @@ import { BriefcaseBusiness } from "lucide-react";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/Testimonials";
 import { ArrowUpRight } from "lucide-react";
-// import TimelineTree from "@/components/TimelineTree";
 
 const EastAfricaMap = dynamic(
   () => import("@/components/EastAfricaMap"),
@@ -274,9 +273,6 @@ export default function Home() {
       <div className="w-full">
         <ChooseUs />
       </div>
-      {/* <div className="w-full">
-        <TimelineTree />
-      </div> */}
       <div className="reveal w-full">
         <PricingSection />
       </div>
