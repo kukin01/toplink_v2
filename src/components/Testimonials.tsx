@@ -60,48 +60,49 @@ function GoogleIcon() {
   );
 }
 
+
+
+
 function TestimonialCard({
   testimonial,
 }: {
   testimonial: (typeof testimonials)[number];
 }) {
   const [expanded, setExpanded] = useState(false);
-
   const isLong = testimonial.review.length > 100;
 
   return (
-    <article
-      className={`group flex w-[300px] shrink-0 flex-col self-start rounded-xl border border-white/15 bg-white/[0.025] p-6 transition-colors duration-500 hover:border-[#FFC400]/60 hover:bg-white/[0.045] sm:w-[350px] sm:p-8 ${
-        expanded ? "min-h-[280px] h-auto" : "min-h-[280px] h-auto"
-      }`}
-    >
-      <div>
-        <div className="mb-6 flex items-center justify-between">
-          <div
-            className="flex items-center gap-1"
-            aria-label="5 out of 5 stars"
-          >
-            {Array.from({ length: 5 }).map((_, index) => (
-              <svg
-                key={index}
-                viewBox="0 0 24 24"
-                className="h-4 w-4 fill-[#FFC400]"
-                aria-hidden="true"
-              >
-                <path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5Z" />
-              </svg>
-            ))}
-          </div>
+    <article className="group flex h-[290px] w-[300px] shrink-0 flex-col rounded-xl border border-white/15 bg-white/[0.025] p-6 transition-colors duration-500 hover:border-[#FFC400]/60 hover:bg-white/[0.045] sm:w-[350px] sm:p-7">
 
-          <Quote
-            className="h-8 w-8 fill-[#FFC400] text-[#FFC400]"
-            strokeWidth={1.5}
-          />
+      <div className="mb-5 flex shrink-0 items-center justify-between">
+        <div
+          className="flex items-center gap-1"
+          aria-label="5 out of 5 stars"
+        >
+          {Array.from({ length: 5 }).map((_, index) => (
+            <svg
+              key={index}
+              viewBox="0 0 24 24"
+              className="h-4 w-4 fill-[#FFC400]"
+              aria-hidden="true"
+            >
+              <path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1-5.8-3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5Z" />
+            </svg>
+          ))}
         </div>
 
+        <Quote
+          className="h-7 w-7 fill-[#FFC400] text-[#FFC400]"
+          strokeWidth={1.5}
+        />
+      </div>
+
+      <div className="min-h-0 flex-1 overflow-hidden">
         <p
-          className={`text-base leading-relaxed text-white/80 sm:text-lg ${
-            expanded ? "" : "line-clamp-4"
+          className={`text-sm leading-relaxed text-white/80 sm:text-[14px] ${
+            expanded
+              ? "max-h-full overflow-y-auto pr-2"
+              : "line-clamp-4"
           }`}
         >
           {testimonial.review}
@@ -111,7 +112,7 @@ function TestimonialCard({
           <button
             type="button"
             onClick={() => setExpanded((prev) => !prev)}
-            className="mt-3 w-fit text-xs font-semibold uppercase tracking-wider text-[#FFC400] transition-colors focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
+            className="mt-2 text-xs font-semibold uppercase tracking-wider text-[#FFC400] transition-colors hover:text-white focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
             aria-expanded={expanded}
           >
             {expanded ? "Read less −" : "Read more +"}
@@ -119,9 +120,9 @@ function TestimonialCard({
         )}
       </div>
 
-      <div className="mt-6 flex shrink-0 items-center justify-between gap-3 border-t border-white/10 pt-5">
+      <div className="mt-4 flex shrink-0 items-center justify-between gap-3 border-t border-white/10 pt-4">
         <div className="min-w-0">
-          <h3 className="wrap-break-word leading-snug text-sm font-semibold text-white sm:text-base">
+          <h3 className="break-words text-sm font-semibold leading-snug text-white">
             {testimonial.name}
           </h3>
           <p className="mt-1 text-xs text-white/40">
