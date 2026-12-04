@@ -17,7 +17,7 @@ import { BriefcaseBusiness } from "lucide-react";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/Testimonials";
 import { ArrowUpRight } from "lucide-react";
-import TimelineTree from "@/components/TimelineTree";
+// import TimelineTree from "@/components/TimelineTree";
 
 const EastAfricaMap = dynamic(
   () => import("@/components/EastAfricaMap"),
