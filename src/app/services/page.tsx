@@ -7,6 +7,8 @@ import Link from "next/link";
 import { Plus, ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import ContactStepperModal from "@/components/ContactStepperModal";
+
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -277,14 +279,14 @@ export default function ServicesPage() {
 
   return (
     <main ref={mainRef} className="bg-white">
-      <section className="px-6 pt-28 pb-24 text-white md:px-16 md:pt-32 lg:px-24 lg:pb-36">
+      <section className="px-5 pt-28 pb-8 text-white md:px-12 md:pt-32 lg:px-24 lg:pb-36">
         <div className="mx-auto grid max-w-7xl items-end gap-12 md:grid-cols-2">
           <h1
             ref={headlineRef}
             className="text-6xl font-bold leading-[0.95] tracking-tight text-[#030912] sm:text-7xl lg:text-[100px]"
           >
             Our Company
-            <span className="mt-3 block text-[#030912]">
+            <span className="block text-[#030912]">
               Services
             </span>
           </h1>
@@ -300,19 +302,23 @@ export default function ServicesPage() {
             </p>
 
             <div ref={buttonRef}>
-              <Link
-                href="/contact"
-                className="mt-9 inline-flex items-center gap-3 rounded-full border border-[#1B354D] bg-[#FFC400] px-7 py-4 text-sm font-semibold text-[#030912] transition hover:bg-[#E5AD00]"
-              >
-                Let's work together
-                <ArrowUpRight size={18} />
-              </Link>
+              <ContactStepperModal 
+                trigger={
+                  <button
+                    type="button"
+                    className="mt-9 inline-flex items-center gap-3 rounded-full border border-[#1B354D] bg-[#FFC400] px-7 py-4 text-sm font-semibold text-[#030912] transition hover:bg-[#E5AD00]"
+                  >
+                    Let's work together
+                    <ArrowUpRight size={18} />
+                  </button>
+                }
+              />
             </div>
           </div>
         </div>
       </section>
 
-      <section className="px-6 py-24 md:px-10 lg:px-24 lg:py-12">
+      <section className="px-6 py-10 md:px-10 lg:px-24 lg:py-3">
         <div className="mx-auto max-w-7xl">
           <div className="space-y-28 lg:space-y-36">
             {services.map((service, index) => (

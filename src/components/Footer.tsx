@@ -72,14 +72,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-[1.4fr_1fr] lg:gap-20">
 
           <div>
-            <h2 className="max-w-2xl text-3xl font-semibold leading-none tracking-[-0.045em] sm:text-4xl md:text-5xl">
+            <h2 className="max-w-2xl text-2xl font-semibold leading-none tracking-[-0.045em] sm:text-3xl md:text-4xl">
               Building digital experiences that{" "}
               <span className="text-[#FFC400]">
                 move businesses forward.
               </span>
             </h2>
 
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-white/45 sm:text-base">
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-white/45 sm:text-xs">
               We help ambitious businesses build their identity,
               strengthen their online presence, and grow through
               purposeful digital solutions.
@@ -94,11 +94,11 @@ export default function Footer() {
                   Phone
                 </span>
 
-                <span className="text-lg font-semibold sm:text-xl">
+                <span className="text-md font-semibold sm:text-lg">
                   +250 780 716 326
                 </span>
 
-                <span className="text-sm text-white/40 transition-colors group-hover:text-white/80">
+                <span className="text-xs text-white/40 transition-colors group-hover:text-white/80">
                   Call us directly
                 </span>
 
@@ -157,12 +157,12 @@ export default function Footer() {
                 Explore
               </h3>
 
-              <ul className="flex flex-col gap-4">
+              <ul className="flex flex-col gap-3">
                 {navigation.map((item) => (
                   <li key={item.label}>
                     <a
                       href={item.href}
-                      className="text-sm text-white/60 transition-colors duration-300 hover:text-white sm:text-base"
+                      className="text-sm text-white/60 transition-colors duration-300 hover:text-white sm:text-xs"
                     >
                       {item.label}
                     </a>
@@ -176,12 +176,12 @@ export default function Footer() {
                 What We Do
               </h3>
 
-              <ul className="flex flex-col gap-4">
+              <ul className="flex flex-col gap-3">
                 {footerServices.map((service) => (
                   <li key={service}>
                     <a
                       href="/services"
-                      className="text-sm text-white/60 transition-colors duration-300 hover:text-white sm:text-base"
+                      className="text-sm text-white/60 transition-colors duration-300 hover:text-white sm:text-xs"
                     >
                       {service}
                     </a>
@@ -202,7 +202,7 @@ export default function Footer() {
                       href={href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group flex w-fit items-center gap-3 text-sm text-white/60 transition-colors hover:text-white sm:text-base"
+                      className="group flex w-fit items-center gap-3 text-sm text-white/60 transition-colors hover:text-white sm:text-xs"
                     >
                       <Icon className="h-4 w-4 text-white/40 transition-colors group-hover:text-[#FFC400]" />
                       {label}
