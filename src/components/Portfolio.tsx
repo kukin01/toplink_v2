@@ -111,8 +111,7 @@ export default function Portfolio() {
           <div>
 
             <h2 className="font-karla text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
-              Our recent works
-              <span className="text-[#FFC400]">.</span>
+              Our recent <span className="text-[#FFC400]">works</span>
             </h2>
           </div>
 

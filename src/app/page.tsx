@@ -17,6 +17,7 @@ import { BriefcaseBusiness } from "lucide-react";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/Testimonials";
 import { ArrowUpRight } from "lucide-react";
+import TimelineTree from "@/components/TimelineTree";
 
 const EastAfricaMap = dynamic(
   () => import("@/components/EastAfricaMap"),
@@ -166,34 +167,27 @@ export default function Home() {
           <div className="mx-auto w-full max-w-6xl">
             <div className="max-w-[740px]">
               <div className="hero-title">
-                <p className="hero-copy mb-3 max-w-md text-xs leading-relaxed tracking-[0.08em] text-white/60 sm:text-sm">
-                  [a kigali studio that designs, develops and brings your
-                  business to market]
-                </p>
-
-                <h1 className="hero-word text-[clamp(3.5rem,8vw,8rem)] font-bold uppercase leading-[0.85] tracking-[-0.075em] text-white">
-                  Brand
-                </h1>
-              </div>
-              <div className="relative z-10 flex w-full max-w-[680px] flex-col items-start">
-                <h2 className="grid grid-cols-[max-content_max-content] items-start gap-x-3 text-left font-bold uppercase leading-[0.85] tracking-[-0.075em] text-white sm:gap-x-6">
-                  <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)] text-[#FFC400]">
-                    From
+                <h1 className="flex flex-col items-start font-bold leading-[0.85] tracking-tight text-white">
+                  <span className="hero-word text-[clamp(3.5rem,8vw,8rem)]">
+                    Brand
                   </span>
-                  <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)]">
-                    First
-                  </span>
-                  <span className="relative mt-3 block min-h-[4.5rem] w-0">
-                    <span className="hero-copy absolute left-0 top-0 w-[15rem] whitespace-normal text-xs font-normal normal-case leading-relaxed tracking-[0.08em] text-white/65 sm:text-sm">
-                      Bring your ideas to life and build the digital presence
-                      to compete and lead in your market.
+                  <span className="flex gap-3 sm:gap-6">
+                    <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)] text-[#FFC400]">
+                      From
+                    </span>
+                    <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)]">
+                      First
                     </span>
                   </span>
                   <span className="hero-word text-[clamp(2.8rem,5.2vw,5.6rem)]">
                     Contact
                   </span>
-                </h2>
+                </h1>
               </div>
+              <p className="hero-copy mt-5 max-w-md text-xs leading-relaxed tracking-[0.08em] text-white/65 sm:text-sm">
+                Bring your ideas to life and build the digital presence to
+                compete and lead in your market.
+              </p>
               <div className="hero-copy mt-8 flex flex-wrap items-center gap-4">
                 <ContactStepperModal
                   trigger={
@@ -222,6 +216,15 @@ export default function Home() {
             </div>
           </div>
         </div>
+        <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 w-[min(340px,calc(100%-3rem))] rounded-2xl border border-[#FFC400]/35 bg-[#030912]/75 p-5 shadow-[0_0_30px_rgba(255,196,0,0.07)] backdrop-blur-xl sm:bottom-16 sm:right-10 sm:p-6 lg:right-16">
+          <p className="text-[9px] sm:text-[10px] mb-3 font-semibold uppercase tracking-[0.12em] text-[#FFC400]/90 sm:text-sm">
+            Our home base
+          </p>
+          <p className="max-w-[270px] text-xs leading-relaxed tracking-[0.08em] text-white/90 sm:text-sm">
+            a kigali studio that designs, develops and brings your business to
+            market
+          </p>
+        </div>
         <div className="absolute bottom-8 left-1/2 z-20 -translate-x-1/2 md:bottom-15">
           <Link
             href="/portfolio"
@@ -240,17 +243,15 @@ export default function Home() {
         </div>
       </section>
       <div className="about grid w-full grid-cols-1 gap-8 bg-white p-6 md:grid-cols-2 md:gap-12 md:px-12 md:py-24">
-        <h2 className="about-title max-w-2xl text-3xl font-bold leading-none tracking-tight text-[#030912] md:text-6xl">
-          We creatively bring your ideas into reality.
+        <h2 className="about-title max-w-2xl text-2xl font-bold leading-none tracking-tight text-[#030912] md:text-5xl">
+          Your brand needs a <span className="text-[#FFC400]">voice</span> let us amplify your message.
         </h2>
 
         <div className="flex max-w-xl flex-col items-start gap-6">
           <p className="about-item text-sm leading-relaxed text-gray-600 md:text-base">
-            We are a team of makers, thinkers, and problem-solvers dedicated
-            to bringing creative ideas into the real world with precision
-            and heart. We don&apos;t just build your website and walk away.
-            We stay responsible for what comes next: the marketing, the ads,
-            the growth. Brand, website and marketing, all in one place.
+            We specialize in delivering exceptional digital marketing services tailored to your business needs.
+            From crafting unique brand identities to building responsive websites, we provide comprehensive solutions 
+            to grow your online presence. Let us amplify your ideas, craft your story, and drive your business forward.
           </p>
 
           <Link
@@ -273,6 +274,9 @@ export default function Home() {
       <div className="w-full">
         <ChooseUs />
       </div>
+      {/* <div className="w-full">
+        <TimelineTree />
+      </div> */}
       <div className="reveal w-full">
         <PricingSection />
       </div>
