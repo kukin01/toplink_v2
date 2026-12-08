@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Quote } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
@@ -80,14 +80,13 @@ function TestimonialCard({
           aria-label="5 out of 5 stars"
         >
           {Array.from({ length: 5 }).map((_, index) => (
-            <svg
+            <Star
               key={index}
               viewBox="0 0 24 24"
-              className="h-4 w-4 fill-[#FFC400]"
+              className="h-4 w-4 shrink-0 text-[#FFC400] fill-[#FFC400]"
+              strokeWidth={1.5}
               aria-hidden="true"
-            >
-              <path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1-5.8-3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5Z" />
-            </svg>
+            />
           ))}
         </div>
 
