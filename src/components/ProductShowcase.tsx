@@ -249,11 +249,11 @@ export default function ProductShowcase() {
       className="relative overflow-hidden bg-[#030912] px-5 py-4 sm:px-8 lg:px-12 lg:py-8"
     >
       <div className="relative z-10 mx-auto max-w-7xl">
-        <div className="mb-8 flex flex-col gap-5 md:mb-10 md:flex-row md:items-end md:justify-between">
+        <div className="grid w-full grid-cols-1 gap-6 p-4 md:grid-cols-2 md:gap-12 md:px-12 md:py-8">
           <h2 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Beyond clients projects, Our <span className="text-[#E5AD00]">products.</span>
           </h2>
-          <p className="max-w-md text-sm leading-7 text-slate-400 sm:text-base">
+          <p className="max-w-sm text-sm flex items-center leading-7 text-slate-400 sm:text-base">
             Digital experiences designed to solve real world challenges
             and make everyday experiences better.
           </p>
