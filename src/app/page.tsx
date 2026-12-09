@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useRef, useCallback } from "react";
+import { useRef, useCallback, useState, useEffect } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -18,6 +18,76 @@ import dynamic from "next/dynamic";
 import Testimonials from "@/components/Testimonials";
 import { ArrowUpRight } from "lucide-react";
 import ProductShowcase from "@/components/ProductShowcase";
+
+
+const serviceWords = [
+  "Design",
+  "Web development",
+  "SEO",
+  "Content",
+  "marketing",
+  "growth",
+];
+
+function RotatingHeadline() {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const wordRef = useRef<HTMLSpanElement>(null);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      const word = wordRef.current;
+
+      if (!word || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        setActiveIndex((current) => (current + 1) % serviceWords.length);
+        return;
+      }
+
+      gsap.to(word, {
+        y: -18,
+        autoAlpha: 0,
+        duration: 0.3,
+        ease: "power2.in",
+        onComplete: () => {
+          setActiveIndex((current) => (current + 1) % serviceWords.length);
+        },
+      });
+    }, 2500);
+
+    return () => window.clearInterval(interval);
+  }, []);
+
+  useEffect(() => {
+    const word = wordRef.current;
+
+    if (!word || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
+    gsap.fromTo(
+      word,
+      { y: 18, autoAlpha: 0 },
+      {
+        y: 0,
+        autoAlpha: 1,
+        duration: 0.45,
+        ease: "power3.out",
+        clearProps: "transform",
+      }
+    );
+  }, [activeIndex]);
+
+  return (
+    <h1 className="hero-word text-white text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl max-w-[550px]">
+      Amplifying your brand with{" "}
+      <span
+        ref={wordRef}
+        className="block text-[#FFC400]"
+      >
+        {serviceWords[activeIndex]}
+      </span>
+    </h1>
+  );
+}
 
 const EastAfricaMap = dynamic(
   () => import("@/components/EastAfricaMap"),
@@ -163,27 +233,10 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute inset-0 z-10 flex items-center px-5 sm:px-8 lg:px-12">
+        <div className="absolute inset-0 z-[5] flex items-center px-5 sm:px-8 lg:px-12 bg-gradient-to-r from-[#030912] via-[#030912]/90 via-35% to-transparent to-75%">
           <div className="mx-auto w-full max-w-6xl">
             <div className="max-w-[740px]">
-              <div className="hero-title">
-                <h1 className="flex flex-col items-start font-bold leading-[0.85] tracking-tight text-white">
-                  <span className="hero-word text-[clamp(3.5rem,8vw,8rem)]">
-                    Brand
-                  </span>
-                  <span className="flex gap-3 sm:gap-6">
-                    <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)] text-[#FFC400]">
-                      From
-                    </span>
-                    <span className="hero-word text-[clamp(3.2rem,6vw,6.2rem)]">
-                      First
-                    </span>
-                  </span>
-                  <span className="hero-word text-[clamp(2.8rem,5.2vw,5.6rem)]">
-                    Contact
-                  </span>
-                </h1>
-              </div>
+              <RotatingHeadline />
               <p className="hero-copy mt-5 max-w-md text-xs leading-relaxed tracking-[0.08em] text-white/65 sm:text-sm">
                 Bring your ideas to life and build the digital presence to
                 compete and lead in your market.
@@ -216,13 +269,9 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 w-[min(340px,calc(100%-3rem))] rounded-2xl border border-[#FFC400]/35 bg-[#030912]/75 p-5 shadow-[0_0_30px_rgba(255,196,0,0.07)] backdrop-blur-xl sm:bottom-16 sm:right-10 sm:p-6 lg:right-16">
+        <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 w-[min(340px,calc(100%-3rem))] rounded-2xl border border-[#FFC400]/35 bg-[#030912]/75 shadow-[0_0_30px_rgba(255,196,0,0.07)] backdrop-blur-xl sm:bottom-16 sm:right-10 lg:right-16">
           <p className="text-[9px] sm:text-[10px] mb-3 font-semibold uppercase tracking-[0.12em] text-[#FFC400]/90 sm:text-sm">
-            Our home base
-          </p>
-          <p className="max-w-[270px] text-xs leading-relaxed tracking-[0.08em] text-white/90 sm:text-sm">
-            a kigali studio that designs, develops and brings your business to
-            market
+            Our home base <span className="text-xl font-semibold block">Kigali, Rwanda</span> 
           </p>
         </div>
         <div className="absolute bottom-8 left-1/2 z-20 -translate-x-1/2 md:bottom-15">
@@ -267,9 +316,6 @@ export default function Home() {
       </div>
       <div className="w-full">
         <Partners />
-      </div>
-      <div className="w-full">
-        <Portfolio />
       </div>
       <div className="w-full">
         <ProductShowcase />
