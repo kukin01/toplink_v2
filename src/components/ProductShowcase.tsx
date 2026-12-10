@@ -249,19 +249,27 @@ export default function ProductShowcase() {
       className="relative overflow-hidden bg-[#030912] px-5 py-4 sm:px-8 lg:px-12 lg:py-8"
     >
       <div className="relative z-10 mx-auto max-w-7xl">
-        <div className="grid w-full grid-cols-1 gap-6 p-4 md:grid-cols-2 md:gap-12 md:px-12 md:py-8">
-          <h2 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
-            Beyond clients projects, Our <span className="text-[#E5AD00]">products.</span>
+        <div className="flex flex-row justify-between md:py-8">
+          <h2 className="text-4xl font-bold leading-none text-white sm:text-5xl lg:text-6xl max-w-md">
+            Our recent <span className="text-[#f8be20]">works</span>
           </h2>
-          <p className="max-w-sm text-sm flex items-center leading-7 text-slate-400 sm:text-base">
-            Digital experiences designed to solve real world challenges
-            and make everyday experiences better.
-          </p>
+          <div>
+            <p className="max-w-[340px] mr-12 border-l-2 pl-4 border-[#f8be20] text-sm flex items-center leading-7 text-slate-400 sm:text-base">
+              A look at some of the ideas we have brought to life through
+              creativity, strategy, and thoughtful execution.
+            </p>
+            <Link
+              href="/services"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#12161B] bg-[#f8be20] rounded-full px-6 py-3 transition-colors cursor-pointer"
+            >
+              All projects
+            </Link>
+          </div> 
         </div>
 
         <div
           ref={stageRef}
-          className="relative mx-auto h-[620px] sm:h-[300px] w-full max-w-6xl md:h-[min(680px,78vh)] md:min-h-[560px]"
+          className="relative mx-auto h-[620px] sm:h-[560px] w-full max-w-6xl md:h-[min(680px,78vh)] md:min-h-[560px]"
         >
           {products.map((product, index) => (
             <div
@@ -284,40 +292,38 @@ export default function ProductShowcase() {
                   className="object-contain p-2 transition-transform duration-500 sm:p-3 group-hover:scale-[1.02]"
                 />
               </Link>
+              <Link
+                href={product.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute bottom-3 right-5 group mt-5 inline-flex items-center gap-2 text-xs font-semibold text-[#f8be20] transition-colors bg-[#12161B]"
+              >
+                Explore product
+                <ArrowUpRight
+                  size={15}
+                  className="transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
+                />
+              </Link>
             </div>
           ))}
 
-          <div className="absolute bottom-3 left-0 z-20 w-full max-w-md md:bottom-0 md:w-[42%]">
+          <div className="absolute bottom-6 md:bottom-4 left-0 z-20 w-full">
             {products.map((product) => (
               <div
                 key={product.name}
-                className="product-description absolute bottom-0 left-0 w-full"
+                className="product-description absolute bottom-[clamp(2rem,6vh,4.5rem)] left-0 w-full"
               >
                 <h3 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl lg:text-5xl">
                   {product.name}
                 </h3>
 
-                <p className="mt-3 text-sm font-medium text-[#E5AD00]">
+                <p className="mt-2 text-sm font-medium text-[#E5AD00]">
                   {product.tagline}
                 </p>
 
-                <p className="mt-2 max-w-sm text-xs leading-6 text-slate-400 sm:text-sm">
+                <p className="mt-1 max-w-2xl text-xs leading-6 text-slate-400 sm:text-sm">
                   {product.description}
                 </p>
-
-                <Link
-                  href={product.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group mt-5 inline-flex items-center gap-2 text-xs font-semibold text-white transition-colors hover:text-[#E5AD00]"
-                >
-                  Explore product
-
-                  <ArrowUpRight
-                    size={15}
-                    className="transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
-                  />
-                </Link>
               </div>
             ))}
           </div>

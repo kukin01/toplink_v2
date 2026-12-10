@@ -1,9 +1,7 @@
+
 "use client";
 
-import { useEffect, useRef } from "react";
 import Image from "next/image";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const partners = [
   { alt: "VaultPay", src: "/partners/VaultPay.svg" },
@@ -14,85 +12,59 @@ const partners = [
   { alt: "Kigali Drive Car Rentals", src: "/partners/Kigali-Drive-Car-Rentals.svg" },
 ];
 
-export default function Partners() {
-  const gridRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
-
-    const grid = gridRef.current;
-    if (!grid) return;
-
-    const mm = gsap.matchMedia();
-
-    mm.add("(min-width: 768px)", () => {
-      const cards = gsap.utils.toArray<HTMLElement>(".partner-card", grid);
-      const mid = (cards.length - 1) / 2;
-
-      cards.forEach((card, i) => {
-        gsap.set(card, { zIndex: Math.round(10 - Math.abs(i - mid) * 2) });
-      });
-
-      gsap.fromTo(
-        cards,
-        {
-          x: (i, el: HTMLElement) => {
-            const gridCenter = grid.offsetWidth / 2;
-            const cardCenter = el.offsetLeft + el.offsetWidth / 2;
-            return gridCenter - cardCenter + (i - mid) * 28;
-          },
-        },
-        {
-          x: 0,
-          ease: "power3.out",
-          stagger: 0.06,
-          scrollTrigger: {
-            trigger: grid,          
-            start: "top 90%",       
-            end: "top 20%",         
-            scrub: 1,
-            invalidateOnRefresh: true, 
-          },
-        }
-      );
-    });
-
-    return () => mm.revert();
-  }, []);
-
+function PartnerRow({ reverse = false }: { reverse?: boolean }) {
   return (
-    <section className="w-full overflow-hidden bg-white px-6 py-12 md:px-12 md:py-20">
-      <div className="mx-auto max-w-7xl">
-        <div className="mb-12 flex flex-col items-center justify-center gap-4 text-center">
-          <h2 className="max-w-xl font-karla text-4xl font-bold leading-tight tracking-tight text-[#030912] md:text-6xl">
-            Meet our Partners
-          </h2>
-          <p className="max-w-md text-sm leading-8 text-gray-600 md:text-base">
-            We believe great things happen when industry leaders come together.
-          </p>
-        </div>
-
-        <div
-          ref={gridRef}
-          className="relative grid grid-cols-1 gap-2 md:grid-cols-6 md:gap-3"
-        >
-          {partners.map((partner) => (
-            <div
-              key={partner.alt}
-              className="partner-card relative flex min-h-[100px] w-full items-center justify-center overflow-hidden rounded-2xl bg-[#F1F2F5] p-4 md:min-h-[110px] md:p-5"
-            >
-              <div className="relative h-12 w-full max-w-[150px]">
-                <Image
-                  src={partner.src}
-                  alt={partner.alt}
-                  fill
-                  sizes="(max-width: 768px) 80vw, 15vw"
-                  className="object-contain"
-                />
+    <div className="w-full overflow-hidden">
+      <div
+        className={`partner-marquee-track flex w-max flex-nowrap ${
+          reverse ? "partner-marquee-reverse" : ""
+        }`}
+      >
+        {[0, 1, 2, 3].map((copy) => (
+          <div
+            key={copy}
+            aria-hidden={copy === 1}
+            className="flex shrink-0 flex-nowrap bg-[#12161B] items-center gap-0 pr-0"
+          >
+            {partners.map((partner) => (
+              <div
+                key={partner.alt}
+                className="group flex h-12 w-[120px] shrink-0 items-center justify-center border border-gray-200 bg-[#F1F2F5] p-6 transition-colors duration-300 hover:bg-white"
+              >
+                <div className="relative h-14 w-full">
+                  <Image
+                    src={partner.src}
+                    alt={copy === 0 ? partner.alt : ""}
+                    fill
+                    sizes="220px"
+                    className="partner-monochrome object-contain transition-all duration-300 group-hover:!grayscale-0 group-hover:!brightness-100 group-hover:!opacity-100"
+                  />
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default function Partners() {
+  return (
+    <section className="w-full overflow-hidden bg-white">
+      <div className="mx-auto mb-10 max-w-7xl px-6 pt-7 text-center">
+        <h2 className="font-karla text-4xl font-bold tracking-tight text-[#030912] md:text-6xl">
+          Meet our <span className="text-[#f8be20]">Partners</span>
+        </h2>
+
+        <p className="mx-auto mt-4 max-w-md text-sm leading-8 text-gray-600 md:text-base">
+          We believe great things happen when industry leaders come together.
+        </p>
+      </div>
+
+      <div className="flex flex-col gap-0">
+        <PartnerRow />
+        <PartnerRow reverse />
       </div>
     </section>
   );
