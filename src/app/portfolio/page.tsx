@@ -105,7 +105,14 @@ export default function PortfolioPage() {
       const projectCards =
         gsap.utils.toArray<HTMLElement>(".portfolio-project");
 
-      projectCards.forEach((card) => {
+      projectCards.forEach((card, index) => {
+        if (index === 0 || index === 1) {
+          gsap.set(card, {
+            y: 0,
+            autoAlpha: 1
+          });
+          return;
+        }
         gsap.fromTo(
           card,
           {
@@ -188,7 +195,7 @@ export default function PortfolioPage() {
           {/* </div> */}
 
           {filteredProjects.length > 0 ? (
-            <div className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-12 md:gap-y-24">
+            <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-12 md:gap-y-16">
               {filteredProjects.map((project, index) => {
                 const isLarge = project.layout === "large";
 
@@ -199,15 +206,15 @@ export default function PortfolioPage() {
                       index === 0
                         ? "md:col-span-7"
                         : index === 1
-                          ? "md:col-span-5 md:mt-28"
+                          ? "md:col-span-5 md:mt-10"
                           : index === 2
                             ? "md:col-span-5"
                             : index === 3
-                              ? "md:col-span-7 md:mt-28"
+                              ? "md:col-span-7 md:mt-10"
                               : index === 4
                                 ? "md:col-span-5"
                                 : index === 5
-                                  ? "md:col-span-7 md:mt-28"
+                                  ? "md:col-span-7 md:mt-10"
                                   : "md:col-span-5"
                     }`}
                   >
@@ -220,8 +227,8 @@ export default function PortfolioPage() {
                       <div
                         className={`relative w-full overflow-hidden rounded-3xl bg-[#F0F0F0] ${
                           isLarge
-                            ? "aspect-5/4"
-                            : "aspect-4/5 md:aspect-4/5"
+                            ? "aspect-4/2"
+                            : "aspect-3/2"
                         }`}
                       >
                         <Image

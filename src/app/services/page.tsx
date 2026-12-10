@@ -218,9 +218,11 @@ export default function ServicesPage() {
       const serviceCards =
         gsap.utils.toArray<HTMLElement>(".service-card");
 
-      serviceCards.forEach((card) => {
+      serviceCards.forEach((card, index) => {
         const image = card.querySelector(".service-image");
         const content = card.querySelector(".service-content");
+
+        if (index === 0) return;
 
         const revealTimeline = gsap.timeline({
           scrollTrigger: {
@@ -279,8 +281,8 @@ export default function ServicesPage() {
 
   return (
     <main ref={mainRef} className="bg-white">
-      <section className="px-5 pt-28 pb-8 text-white md:px-12 md:pt-32 lg:px-24 lg:pb-36">
-        <div className="mx-auto grid max-w-7xl items-end gap-12 md:grid-cols-2">
+      <section className="px-5 pt-28 text-white sm:px-8 md:px-12 md:pt-32">
+        <div className="mx-auto grid max-w-7xl border-b border-[#1B354D]/25 pb-10 items-end gap-12 md:grid-cols-2">
           <h1
             ref={headlineRef}
             className="text-6xl font-bold leading-[0.95] tracking-tight text-[#030912] sm:text-7xl lg:text-[100px]"
@@ -318,9 +320,9 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="px-6 py-10 md:px-10 lg:px-24 lg:py-3">
+      <section className="px-6 md:px-10 py-12">
         <div className="mx-auto max-w-7xl">
-          <div className="space-y-28 lg:space-y-36">
+          <div className="space-y-14 lg:space-y-18">
             {services.map((service, index) => (
               <article
                 key={service.slug}
