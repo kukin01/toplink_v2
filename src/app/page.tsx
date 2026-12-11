@@ -233,7 +233,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute inset-0 z-[5] flex items-center px-5 sm:px-8 lg:px-12 bg-gradient-to-r from-[#030912] via-[#030912]/90 via-45% to-transparent to-75%">
+        <div className="absolute inset-0 z-[5] flex items-center px-5 sm:px-8 lg:px-12 bg-gradient-to-r from-[#030912] via-[#030912]/90 via-40% to-transparent to-75%">
           <div className="mx-auto w-full max-w-6xl">
             <div className="max-w-[740px]">
               <RotatingHeadline />
