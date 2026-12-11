@@ -293,7 +293,7 @@ export default function Home() {
           </Link>
         </div>
       </section>
-      <div className="about grid w-full grid-cols-1 gap-8 bg-white p-6 md:grid-cols-2 md:gap-12 md:px-12 md:py-24">
+      <div className="about grid w-full grid-cols-1 gap-8 bg-white p-6 md:grid-cols-2 md:gap-12 md:px-12 md:py-14">
         <h2 className="about-title max-w-2xl text-2xl font-bold leading-none tracking-tight text-[#030912] md:text-5xl">
           Your brand needs a <span className="text-[#FFC400]">voice</span> let us amplify your message.
         </h2>
