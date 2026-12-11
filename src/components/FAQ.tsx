@@ -32,9 +32,9 @@ export default function FAQ() {
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
 
         <div className="flex flex-col items-start">
-          <h2 className="max-w-md text-4xl font-bold leading-none sm:text-5xl md:text-6xl">
+          <h2 className="max-w-md text-2xl font-bold leading-none sm:text-5xl md:text-4xl">
             Got questions?
-            <span className="text-[#E5AD00]"> We've got answers.</span>
+            <span className="text-[#E5AD00] block"> We've got answers.</span>
           </h2>
 
           <p className="mt-4 max-w-sm font-inter text-sm leading-normal text-[#030912]/60 md:text-base">

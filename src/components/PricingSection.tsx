@@ -58,7 +58,7 @@ export default function PricingSection() {
               aria-checked={isYearly}
               aria-label="Yearly billing"
               onClick={() => setIsYearly((yearly) => !yearly)}
-              className="relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full p-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#030912]"
+              className="relative inline-flex h-7 w-12 shrink-0 bg-[#12161B] cursor-pointer items-center rounded-full p-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#030912]"
             >
               <span
                 className={`h-5 w-5 rounded-full bg-[#FFC400] transition-transform ${

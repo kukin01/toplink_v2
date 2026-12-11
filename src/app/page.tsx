@@ -77,11 +77,11 @@ function RotatingHeadline() {
   }, [activeIndex]);
 
   return (
-    <h1 className="hero-word text-white text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl max-w-[550px]">
-      Amplifying your brand with{" "}
+    <h1 className="hero-word text-white text-xl font-semibold leading-none tracking-tight sm:text-3xl lg:text-5xl max-w-[750px]">
+      Amplifying your<span className="block"> brand</span> with{" "}
       <span
         ref={wordRef}
-        className="block text-[#FFC400]"
+        className="text-[#FFC400]"
       >
         {serviceWords[activeIndex]}
       </span>
@@ -225,7 +225,7 @@ export default function Home() {
       ref={container}
       className="flex flex-col items-center justify-center overflow-hidden"
     >
-      <section className="hero-section relative h-[100svh] min-h-[44rem] w-full overflow-hidden bg-[#030912] md:h-screen">
+      <section className="hero-section relative h-[100svh] min-h-[44rem] w-full overflow-hidden bg-[#12161B] md:h-screen">
         <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
           <div className="absolute right-0 top-1/2 h-162.5 w-162.5 -translate-y-1/2 translate-x-[48%] sm:h-[850px] sm:w-[850px] sm:translate-x-[35%] lg:h-[1050px] lg:w-[1050px] lg:translate-x-[30%]">
             <div className="globe-slide h-full w-full">
