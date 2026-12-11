@@ -16,7 +16,7 @@ import ContactStepperModal from "@/components/ContactStepperModal";
 import { BriefcaseBusiness } from "lucide-react";
 import dynamic from "next/dynamic";
 import Testimonials from "@/components/Testimonials";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import ProductShowcase from "@/components/ProductShowcase";
 
 
@@ -269,10 +269,12 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 w-[min(340px,calc(100%-3rem))] rounded-2xl border border-[#FFC400]/35 bg-[#030912]/75 shadow-[0_0_30px_rgba(255,196,0,0.07)] backdrop-blur-xl sm:bottom-16 sm:right-10 lg:right-16">
-          <p className="text-[9px] sm:text-[10px] mb-3 font-semibold uppercase tracking-[0.12em] text-[#FFC400]/90 sm:text-sm">
-            Our home base <span className="text-xl font-semibold block">Kigali, Rwanda</span> 
-          </p>
+        <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 sm:bottom-16 sm:right-10 sm:bottom-16 lg:right-16">
+          <div className="flex items-center rounded-full border border-[#FFC400]/35 bg-[#030912]/80 px-4 py-2 shadow-[0_4px_20px_rgba(0,0,0,0.25)] backdrop-blur-md">
+            <span className="text-sm font-semibold text-white tracking-wide">
+              Kigali, Rwanda
+            </span>
+          </div>
         </div>
         <div className="absolute bottom-8 left-1/2 z-20 -translate-x-1/2 md:bottom-15">
           <Link

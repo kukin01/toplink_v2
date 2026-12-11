@@ -126,49 +126,49 @@ export default function Portfolio() {
           className="relative h-[72svh] min-h-135 max-h-190 w-full"
         >
           {portfolio.map((project, index) => (
-            <article
-              key={project.slug}
-              className="portfolio-card absolute inset-0 grid grid-cols-1 overflow-hidden rounded-[24px] bg-white shadow-2xl sm:rounded-[30px] md:grid-cols-[1.15fr_0.85fr]"
-            >
-              <div className="relative min-h-0 overflow-hidden bg-[#061321]">
-                <Image
-                  src={project.src}
-                  alt={project.name}
-                  fill
-                  priority={index === 0}
-                  sizes="(max-width: 768px) 100vw, 60vw"
-                  className="object-cover"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-[#030912]/40 via-transparent to-transparent" />
-              </div>
-
-              <div className="flex min-h-0 flex-col justify-center bg-white px-6 py-7 text-[#030912] sm:px-9 sm:py-9 lg:px-12 lg:py-12">
-                <p className="mb-4 font-inter text-xs font-bold tracking-[0.2em] text-[#FFC400]">
+          <article
+            key={project.slug}
+            className="portfolio-card absolute inset-0 overflow-hidden rounded-[24px] bg-[#061321] shadow-2xl sm:rounded-[30px]"
+          >
+            <div className="absolute inset-0">
+              <Image
+                src={project.src}
+                alt={project.name}
+                fill
+                priority={index === 0}
+                sizes="100vw"
+                className="object-cover"
+              />
+            </div>          
+            <div className="absolute inset-0 bg-gradient-to-t from-[#030912] via-[#030912]/65 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 z-10 p-5 sm:p-8 md:p-10 lg:p-12">
+              <div className="max-w-2xl">
+                <p className="mb-3 font-inter text-xs font-bold tracking-[0.2em] text-[#FFC400]">
                   {project.category}
                 </p>
-
-                <h3 className="mb-4 font-karla text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
+          
+                <h3 className="mb-3 font-karla text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
                   {project.name}
                 </h3>
-
-                <p className="mb-7 max-w-md font-inter text-sm leading-7 text-[#030912]/65 sm:text-base">
+          
+                <p className="mb-5 max-w-xl font-inter text-sm leading-7 text-white/75 sm:text-base">
                   {project.description}
                 </p>
-
+          
                 <Link
                   href="/portfolio"
-                  className="group inline-flex w-fit items-center gap-3 border-b border-[#1B354D] pb-2 font-karla text-base font-bold text-[#030912] transition-colors duration-300 hover:border-[#E5AD00] hover:text-[#E5AD00]"
+                  className="group inline-flex w-fit items-center gap-3 border-b border-white/50 pb-2 font-karla text-base font-bold text-white transition-colors duration-300 hover:border-[#FFC400] hover:text-[#FFC400]"
                 >
                   Explore More
-
+          
                   <ArrowUpRight
                     size={19}
                     className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
                   />
                 </Link>
               </div>
-            </article>
+            </div>
+          </article>
           ))}
         </div>
 

@@ -39,9 +39,9 @@ function KigaliMarker() {
         html: `
           <div class="kigali-marker">
             <span class="kigali-marker-pulse"></span>
-            <span class="kigali-marker-pulse delay"></span>
+            <span class="kigali-marker-pulse delay"></span> 
             <span class="kigali-marker-core">
-              <svg viewBox="0 0 24 24" fill="none">
+            <svg viewBox="0 0 24 24" fill="none">
                 <path
                   d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
                   fill="#FFC400"
@@ -75,7 +75,7 @@ function KigaliMarker() {
 
   return (
     <>
-      <Circle
+      {/* <Circle
         center={[-1.9441, 30.0619]}
         radius={18000}
         pathOptions={{
@@ -85,7 +85,7 @@ function KigaliMarker() {
           fillColor: "#FFC400",
           fillOpacity: 0.07,
         }}
-      />
+      /> */}
       <Marker position={[-1.9441, 30.0619]} icon={icon} />
     </>
   );
