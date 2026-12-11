@@ -29,9 +29,9 @@ function PartnerRow({ reverse = false }: { reverse?: boolean }) {
             {partners.map((partner) => (
               <div
                 key={partner.alt}
-                className="group flex h-12 w-[120px] shrink-0 items-center justify-center border border-gray-200 bg-[#F1F2F5] p-6 transition-colors duration-300 hover:bg-white"
+                className="group flex h-12 w-[180px] shrink-0 items-center justify-center border border-gray-200 bg-[#F1F2F5] p-3 transition-colors duration-300 hover:bg-white md:h-24 md:w-[220px]"
               >
-                <div className="relative h-14 w-full">
+                <div className="relative h-12 w-full md:h-14">
                   <Image
                     src={partner.src}
                     alt={copy === 0 ? partner.alt : ""}
@@ -51,7 +51,7 @@ function PartnerRow({ reverse = false }: { reverse?: boolean }) {
 
 export default function Partners() {
   return (
-    <section className="w-full overflow-hidden bg-white">
+    <section className="w-full overflow-hidden bg-white mb-15">
       <div className="mx-auto mb-10 max-w-7xl px-6 pt-7 text-center">
         <h2 className="font-karla text-4xl font-bold tracking-tight text-[#030912] md:text-6xl">
           Meet our <span className="text-[#f8be20]">Partners</span>
