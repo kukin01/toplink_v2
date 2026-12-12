@@ -22,7 +22,7 @@ import ProductShowcase from "@/components/ProductShowcase";
 
 const serviceWords = [
   "Design",
-  "Web development",
+  "Website",
   "SEO",
   "Content",
   "marketing",
@@ -78,7 +78,7 @@ function RotatingHeadline() {
 
   return (
     <h1 className="hero-word text-white text-xl font-semibold leading-none tracking-tight sm:text-3xl lg:text-5xl max-w-[750px]">
-      Amplifying your<span className="block"> brand</span> with{" "}
+      Amplifying <span className="block">your brand</span> with{" "}
       <span
         ref={wordRef}
         className="text-[#FFC400]"

@@ -258,12 +258,6 @@ export default function ProductShowcase() {
               A look at some of the ideas we have brought to life through
               creativity, strategy, and thoughtful execution.
             </p>
-            <Link
-              href="/services"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#12161B] bg-[#f8be20] rounded-full px-6 py-3 transition-colors cursor-pointer"
-            >
-              All projects
-            </Link>
           </div> 
         </div>
 
@@ -327,6 +321,13 @@ export default function ProductShowcase() {
               </div>
             ))}
           </div>
+
+          <Link
+            href="/portfolio"
+            className="absolute bottom-6 right-0 z-30 inline-flex items-center gap-2 rounded-full bg-[#f8be20] px-6 py-3 text-sm font-semibold text-[#12161B] transition-colors md:bottom-10"
+          >
+            All projects
+          </Link>
         </div>
 
       </div>

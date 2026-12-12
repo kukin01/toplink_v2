@@ -7,13 +7,20 @@ import { ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const categories = ["Web Development", "Brand Identity", "Marketing",];
+const serviceCategories = [
+  "Web Development",
+  "Brand Identity",
+  "SEO Services",
+  "Digital Marketing",
+  "Content Creation",
+  "Ad Campaign",
+  "Social Media Growth",
+];
+const categories = ["Web Development", "Brand Identity", "Digital Marketing"];
 const allCategories = [
   "All",
   ...categories,
-  "SEO",
-  "Content Creation",
-  "Ad Campaign",
+  ...serviceCategories.filter((category) => !categories.includes(category)),
 ];
 
 const projects = [
@@ -75,7 +82,36 @@ const projects = [
     src: "/portfolio/trekstales.jpg",
     description: "A visually captivating site showcasing a variety of safari packages, wildlife experiences, and travel services in East Africa.",
     layout: "small",
-  }  
+  },
+  {
+    name: "Duhuze",
+    link: "https://www.rsvp-duhuze.com",
+    categories: serviceCategories,
+    src: "/izyo/duhuze.png",
+    description:
+      "A digital platform for creating events and managing guest experiences.",
+    layout: "large",
+  },
+  {
+    name: "Dusinye",
+    link: "https://esign-dusinye.com",
+    categories: serviceCategories,
+    src: "/izyo/e-dusinye.png",
+    imageFit: "contain",
+    description:
+      "A smarter way to manage documents and electronic signatures.",
+    layout: "small",
+  },
+  {
+    name: "Zamo Sport",
+    link: "https://zamo-sport.com",
+    categories: serviceCategories,
+    src: "/izyo/zamo.png",
+    imageFit: "contain",
+    description:
+      "A platform designed to simplify sports leagues, teams and competitions.",
+    layout: "small",
+  },
 ];
 
 export default function PortfolioPage() {
@@ -198,6 +234,8 @@ export default function PortfolioPage() {
             <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-12 md:gap-y-16">
               {filteredProjects.map((project, index) => {
                 const isLarge = project.layout === "large";
+                const imageFit =
+                  "imageFit" in project && project.imageFit === "contain";
 
                 return (
                   <article
@@ -215,7 +253,16 @@ export default function PortfolioPage() {
                                 ? "md:col-span-5"
                                 : index === 5
                                   ? "md:col-span-7 md:mt-10"
-                                  : "md:col-span-5"
+                                  : index === 6
+                                    ? "md:aspect-5/3 md:col-span-5"
+                                    : index === 7
+                                      ? "md:col-span-7 md:mt-10"
+                                      : index === 8
+                                        ? "md:aspect-4/3 md:col-span-5"
+                                        : index === 9
+                                          ? "md:col-span-7 md:mt-10"
+                                          : "md:col-span-5"
+                                  
                     }`}
                   >
                     <a
@@ -225,11 +272,9 @@ export default function PortfolioPage() {
                       className="block"
                     >
                       <div
-                        className={`relative w-full overflow-hidden rounded-3xl bg-[#F0F0F0] ${
-                          isLarge
-                            ? "aspect-4/2"
-                            : "aspect-3/2"
-                        }`}
+                        className={`relative w-full overflow-hidden ${
+                          imageFit ? "" : "rounded-3xl bg-[#F0F0F0]"
+                        } ${isLarge ? "aspect-4/2" : "aspect-5/3"}`}
                       >
                         <Image
                           src={project.src}
@@ -240,7 +285,11 @@ export default function PortfolioPage() {
                               ? "(max-width: 768px) 100vw, 60vw"
                               : "(max-width: 768px) 100vw, 40vw"
                           }
-                          className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                          className={`transition-transform rounded-md duration-700 ease-out ${
+                            imageFit
+                              ? "object-contain p-4"
+                              : "object-cover group-hover:scale-[1.04]"
+                          }`}
                         />
 
                         <div className="absolute inset-0 bg-[#030912]/0 transition-colors duration-500 group-hover:bg-[#030912]/10" />
