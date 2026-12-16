@@ -165,11 +165,6 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
       </MapContainer>
 
       <div className="kigali-map-vignette" />
-
-      <div className="kigali-map-coordinate">
-        <span className="kigali-map-coordinate-dot" />
-        RWANDA · EAST AFRICA
-      </div>
     </div>
   );
 }
