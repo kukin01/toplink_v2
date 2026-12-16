@@ -77,7 +77,7 @@ function RotatingHeadline() {
   }, [activeIndex]);
 
   return (
-    <h1 className="hero-word text-white text-xl font-semibold leading-none tracking-tight sm:text-3xl lg:text-5xl max-w-[750px]">
+    <h1 className="hero-word max-w-[750px] text-4xl font-semibold leading-none tracking-tight text-white sm:text-5xl lg:text-6xl">
       Amplifying <span className="block">your brand</span> with{" "}
       <span
         ref={wordRef}

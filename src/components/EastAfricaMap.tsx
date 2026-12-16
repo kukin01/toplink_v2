@@ -59,20 +59,6 @@ function KigaliMarker() {
     [],
   );
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      const element = document.querySelector(".leaflet-container");
-  
-      console.log("MAP DIMENSIONS:", {
-        exists: !!element,
-        width: element?.clientWidth,
-        height: element?.clientHeight,
-      });
-    }, 1500);
-  
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <>
       {/* <Circle
@@ -129,7 +115,7 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
         zoomControl={false}
         scrollWheelZoom={false}
         dragging={false}
-        attributionControl
+        attributionControl={false}
         className="kigali-map"
         style={{ width: "100%", height: "100%", minHeight:"420px" }}
       >
@@ -163,7 +149,6 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
         <KigaliMarker />
         <MapReady onReady={onReady} />
       </MapContainer>
-
       <div className="kigali-map-vignette" />
     </div>
   );
