@@ -62,34 +62,48 @@ export default function ProductShowcase() {
     mm.add(
       {
         desktop: "(min-width: 768px)",
-        mobile: "(max-width: 767px)",
         reducedMotion: "(prefers-reduced-motion: reduce)",
       },
       (context) => {
         const conditions = context.conditions as {
           desktop: boolean;
-          mobile: boolean;
           reducedMotion: boolean;
         };
 
-        if (conditions.reducedMotion) return;
+        if (!conditions.desktop) return;
 
-        const desktop = conditions.desktop;
-
-        const activeWidth = desktop ? "54%" : "78%";
-        const sideWidth = desktop ? "37%" : "62%";
+        const activeWidth = "54%";
+        const sideWidth = "37%";
 
         const getPositions = () => {
           const stageWidth = stage.clientWidth;
 
           return {
-            left: -(stageWidth * (desktop ? 0.235 : 0.20)),
+            left: -(stageWidth * 0.235),
             center: 0,
-            right: stageWidth * (desktop ? 0.235 : 0.20),
+            right: stageWidth * 0.235,
           };
         };
 
         const positions = getPositions();
+
+        if (conditions.reducedMotion) {
+          cards.forEach((card, index) => {
+            gsap.set(card, {
+              left: "50%",
+              xPercent: -50,
+              x: [positions.center, positions.left, positions.right][index],
+              width: index === 0 ? activeWidth : sideWidth,
+              scale: index === 0 ? 1 : 0.82,
+              zIndex: index === 0 ? 6 : index === 1 ? 4 : 3,
+              autoAlpha: 1,
+              transformOrigin: "center center",
+            });
+          });
+          gsap.set(descriptions, { autoAlpha: 0, y: 0 });
+          gsap.set(descriptions[0], { autoAlpha: 1 });
+          return;
+        }
 
         cards.forEach((card, index) => {
           gsap.set(card, {
@@ -249,21 +263,21 @@ export default function ProductShowcase() {
       className="relative overflow-hidden bg-[#030912] px-5 py-4 sm:px-8 lg:px-12 lg:py-8"
     >
       <div className="relative z-10 mx-auto max-w-7xl">
-        <div className="flex flex-row justify-between md:py-8">
-          <h2 className="text-4xl font-bold leading-none text-white sm:text-5xl lg:text-6xl max-w-md">
+        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:py-8">
+          <h2 className="max-w-md text-4xl font-bold leading-none text-white sm:text-5xl lg:text-6xl">
             Our recent <span className="text-[#f8be20]">works</span>
           </h2>
-          <div>
-            <p className="max-w-[340px] mr-12 border-l-2 pl-4 border-[#f8be20] text-sm flex items-center leading-7 text-slate-400 sm:text-base">
+          <div className="md:pb-1">
+            <p className="flex max-w-[340px] items-center border-l-2 border-[#f8be20] pl-4 text-sm leading-7 text-slate-400 md:mr-12 sm:text-base">
               A look at some of the ideas we have brought to life through
               creativity, strategy, and thoughtful execution.
             </p>
-          </div> 
+          </div>
         </div>
 
         <div
           ref={stageRef}
-          className="relative mx-auto h-[620px] sm:h-[560px] w-full max-w-6xl md:h-[min(680px,78vh)] md:min-h-[560px]"
+          className="relative mx-auto hidden h-[min(680px,78vh)] min-h-[560px] w-full max-w-6xl md:block"
         >
           {products.map((product, index) => (
             <div
@@ -328,6 +342,61 @@ export default function ProductShowcase() {
           >
             All projects
           </Link>
+        </div>
+
+        <div className="mt-20 space-y-18 md:hidden">
+          {products.map((product, index) => (
+            <article key={product.name}>
+              <div className="relative aspect-video overflow-hidden rounded-xl border border-[#294057] bg-[#0B1929] shadow-[0_20px_45px_rgba(0,0,0,0.45)]">
+                <Link
+                  href={product.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Visit ${product.name} official website`}
+                  className="absolute inset-0 block"
+                >
+                  <Image
+                    src={product.image}
+                    alt={`${product.name} application screenshot`}
+                    fill
+                    priority={index === 0}
+                    sizes="(max-width: 767px) 90vw"
+                    className="object-contain p-2"
+                  />
+                </Link>
+                <Link
+                  href={product.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute bottom-3 right-3 z-10 inline-flex items-center gap-2 rounded-md bg-[#12161B]/95 px-3 py-2 text-xs font-semibold text-[#f8be20]"
+                >
+                  Explore product
+                  <ArrowUpRight size={15} />
+                </Link>
+              </div>
+
+              <div className="pt-5">
+                <h3 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+                  {product.name}
+                </h3>
+                <p className="mt-3 text-sm font-medium text-[#E5AD00]">
+                  {product.tagline}
+                </p>
+                <p className="mt-2 text-sm leading-6 text-slate-400">
+                  {product.description}
+                </p>
+              </div>
+            </article>
+          ))}
+
+          <div className="flex justify-end pt-2">
+            <Link
+              href="/portfolio"
+              className="inline-flex items-center gap-2 rounded-full bg-[#f8be20] px-6 py-3 text-sm font-semibold text-[#12161B]"
+            >
+              All projects
+            </Link>
+          </div>
         </div>
 
       </div>
