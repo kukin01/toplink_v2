@@ -391,6 +391,7 @@ export default function ContactStepperModal({
                       </Label>
                       <Input
                         id="fullName"
+                        className="rounded-lg"
                         placeholder="Your full name"
                         value={formData.fullName}
                         onChange={(e) =>
@@ -405,6 +406,7 @@ export default function ContactStepperModal({
                       </Label>
                       <Input
                         id="company"
+                        className="rounded-lg"
                         placeholder="Your company name"
                         value={formData.company}
                         onChange={(e) =>
@@ -420,6 +422,7 @@ export default function ContactStepperModal({
                       <Input
                         id="email"
                         type="email"
+                        className="rounded-lg"
                         placeholder="you@company.com"
                         value={formData.email}
                         onChange={(e) =>
@@ -507,7 +510,7 @@ export default function ContactStepperModal({
                     <Textarea
                       id="projectIdea"
                       placeholder="Tell us about your business, the idea you have in mind, what you want to build, who it is for, and what you hope to achieve..."
-                      className="min-h-36 resize-y"
+                      className="min-h-36 resize-y rounded-lg"
                       value={formData.projectIdea}
                       onChange={(e) =>
                         updateField("projectIdea", e.target.value)
@@ -590,6 +593,7 @@ export default function ContactStepperModal({
                     <Input
                       id="phone"
                       type="tel"
+                      className="rounded-lg"
                       placeholder="+250 7XX XXX XXX"
                       value={formData.phone}
                       onChange={(e) =>
@@ -621,7 +625,7 @@ export default function ContactStepperModal({
                     <Textarea
                       id="additionalInfo"
                       placeholder="Additional details, reference links, questions or anything else you'd like to share..."
-                      className="min-h-28"
+                      className="min-h-28 rounded-lg"
                       value={formData.additionalInfo}
                       onChange={(e) =>
                         updateField("additionalInfo", e.target.value)

@@ -315,7 +315,7 @@ export default function ProductShowcase() {
             </div>
           ))}
 
-          <div className="absolute bottom-6 md:bottom-4 left-0 z-20 w-full">
+          <div className="absolute bottom-5 md:bottom-3 left-0 z-20 w-full">
             {products.map((product) => (
               <div
                 key={product.name}
