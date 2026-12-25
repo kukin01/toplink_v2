@@ -29,43 +29,67 @@ const serviceWords = [
   "growth",
 ];
 
+
 function RotatingHeadline() {
   const [activeIndex, setActiveIndex] = useState(0);
   const wordRef = useRef<HTMLSpanElement>(null);
+  const animationRef = useRef<gsap.core.Timeline | null>(null);
 
   useEffect(() => {
+    const word = wordRef.current;
+
+    if (!word) return;
+
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (prefersReducedMotion) return;
+
     const interval = window.setInterval(() => {
-      const word = wordRef.current;
+      const currentWord = wordRef.current;
 
-      if (!word || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        setActiveIndex((current) => (current + 1) % serviceWords.length);
-        return;
-      }
+      if (!currentWord) return;
 
-      gsap.to(word, {
-        y: -18,
-        autoAlpha: 0,
-        duration: 0.3,
-        ease: "power2.in",
+      animationRef.current?.kill();
+
+      animationRef.current = gsap.timeline({
         onComplete: () => {
-          setActiveIndex((current) => (current + 1) % serviceWords.length);
+          setActiveIndex((current) => 
+            (current + 1) % serviceWords.length
+          );
         },
+      });
+
+      animationRef.current.to(currentWord, {
+        y: -10,
+        autoAlpha: 0,
+        duration: 0.4,
+        ease: "power2.in",
       });
     }, 2500);
 
-    return () => window.clearInterval(interval);
+    return () => {
+      window.clearInterval(interval);
+      animationRef.current?.kill();
+    };
   }, []);
 
   useEffect(() => {
     const word = wordRef.current;
 
-    if (!word || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (!word || window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches) {
       return;
     }
 
     gsap.fromTo(
       word,
-      { y: 18, autoAlpha: 0 },
+      {
+        y: 15,
+        autoAlpha: 0,
+      },
       {
         y: 0,
         autoAlpha: 1,
@@ -78,11 +102,10 @@ function RotatingHeadline() {
 
   return (
     <h1 className="hero-word max-w-[750px] text-4xl font-semibold leading-none tracking-tight text-white sm:text-5xl lg:text-6xl">
-      
       Amplifying <span className="block">your brand</span> with{" "}
       <span
         ref={wordRef}
-        className="text-[#f8be20]"
+        className="inline-block text-[#f8be20]"
       >
         {serviceWords[activeIndex]}
       </span>

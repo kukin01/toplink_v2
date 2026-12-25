@@ -297,7 +297,7 @@ export default function ContactStepperModal({
       <DialogTrigger
         render={
           trigger ?? (
-            <Button className="bg-[#12161B] px-7 py-6 text-white hover:bg-[#061321]">
+            <Button className="bg-[#12161B] px-7 py-6 text-white hover:bg-[#061321] rounded-lg">
               Start a project
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
@@ -663,7 +663,7 @@ export default function ContactStepperModal({
                   variant="outline"
                   onClick={handleBack}
                   disabled={step === 1 || isSubmitting}
-                  className="gap-2"
+                  className="gap-2 rounded-lg"
                 >
                   <ArrowLeft size={16} />
                   Back
@@ -673,7 +673,7 @@ export default function ContactStepperModal({
                   <Button
                     type="button"
                     onClick={handleNext}
-                    className="gap-2 bg-[#12161B] px-6 text-white hover:bg-[#061321]"
+                    className="gap-2 bg-[#12161B] px-6 text-white hover:bg-[#061321] rounded-lg"
                   >
                     Continue
                     <ArrowRight size={16} />
