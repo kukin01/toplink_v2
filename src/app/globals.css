@@ -113,32 +113,14 @@
 .kigali-map .leaflet-container {
   width: 100%;
   height: 100%;
-  background: #030912;
-}
-.kigali-map-shell {
-  position: absolute;
-  top: 0;
-  left: -18%;
-  width: 100%;
-  height: 100%;
-  min-height: 420px;
-  z-index: 1;
-  overflow: hidden;
-  isolation: isolate;
-  background: #030912;
-}
-
-.kigali-map {
-  position: absolute !important;
-  inset: 0;
-  width: 100% !important;
-  height: 100% !important;
-  min-height: 420px;
-  background: #030912;
+  background: #12161B;
 }
 
 .kigali-map .leaflet-tile {
-  filter: brightness(0.82) saturate(0.8);
+  filter: grayscale(1) brightness(0.65) saturate(0.85);
+  opacity: 0.45;
+  mix-blend-mode: screen;
+
 }
 
 .kigali-map .leaflet-marker-pane {
@@ -153,26 +135,53 @@
   border: none !important;
 }
 
+.kigali-map-shell {
+  position: absolute;
+  top: 0;
+  left: -18%;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  z-index: 1;
+  overflow: hidden;
+  isolation: isolate;
+  background: #12161B;
+}
+
+.kigali-map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  background: #12161B;
+}
+
+.kigali-map canvas {
+  outline: none;
+}
+
 .kigali-map-vignette {
   position: absolute;
   inset: 0;
-  z-index: 400;
+  z-index: 2;
   pointer-events: none;
   background:
     radial-gradient(
       ellipse at 55% 48%,
       transparent 25%,
-      rgba(3, 9, 18, 0.12) 65%,
-      #030912 100%
+      rgba(18, 22, 27, 0.12) 65%,
+      #12161B 100%
     ),
     linear-gradient(
       90deg,
-      #030912 0%,
+      #12161B 0%,
       transparent 28%,
       transparent 78%,
-      #030912 100%
+      #12161B 100%
     );
 }
+
 
 .kigali-map-attribution {
   position: absolute;

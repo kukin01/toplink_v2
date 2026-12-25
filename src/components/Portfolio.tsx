@@ -104,7 +104,7 @@ export default function Portfolio() {
     <section
       ref={sectionRef}
       id="portfolio"
-      className="w-full overflow-hidden bg-[#030912] px-5 py-16 text-white sm:px-8 md:px-12 md:py-24"
+      className="w-full overflow-hidden bg-[#12161B] px-5 py-16 text-white sm:px-8 md:px-12 md:py-24"
     >
       <div className="mx-auto max-w-6xl">
         <div className="mb-10 flex flex-col justify-between gap-5 md:mb-12 md:flex-row md:items-end">
@@ -140,7 +140,7 @@ export default function Portfolio() {
                 className="object-cover"
               />
             </div>          
-            <div className="absolute inset-0 bg-gradient-to-t from-[#030912] via-[#030912]/65 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#12161B] via-[#12161B]/65 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 z-10 p-5 sm:p-8 md:p-10 lg:p-12">
               <div className="max-w-2xl">
                 <p className="mb-3 font-inter text-xs font-bold tracking-[0.2em] text-[#f8be20]">

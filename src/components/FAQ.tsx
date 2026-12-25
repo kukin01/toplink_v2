@@ -46,7 +46,7 @@ export default function FAQ() {
             trigger={
               <button
                 type="button"
-                className="mt-5 inline-flex items-center gap-3 rounded-full bg-[#030912] px-7 py-3 font-karla text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#061321]"
+                className="mt-5 inline-flex items-center gap-3 rounded-full bg-[#12161B] px-7 py-3 font-karla text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#061321]"
               >
                 Talk to us
                 <span className="text-[#f8be20]">↗</span>
@@ -82,7 +82,7 @@ export default function FAQ() {
                     </span>
                   </span>
 
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#030912]/5 text-[#030912] transition-colors">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#12161B]/5 text-[#030912] transition-colors">
                     {isOpen ? (
                       <Minus size={17} />
                     ) : (

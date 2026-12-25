@@ -137,7 +137,7 @@ function TestimonialCard({
 
 export default function Testimonials() {
   return (
-    <section className="w-full overflow-hidden bg-[#030912] py-20 text-white md:py-28">
+    <section className="w-full overflow-hidden bg-[#12161B] py-20 text-white md:py-28">
       <div className="mx-auto mb-14 max-w-7xl px-5 sm:px-8 md:mb-20 md:px-12">
         <h2 className="text-4xl font-bold uppercase leading-[0.95] tracking-[-0.06em] sm:text-5xl md:text-7xl">
           What our{" "}

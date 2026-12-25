@@ -34,7 +34,7 @@ export default function ChooseUs() {
   return (
     <section
       ref={container}
-      className="bg-[#030912] px-6 py-16 text-white sm:px-10 md:py-20 lg:px-16"
+      className="bg-[#12161B] px-6 py-16 text-white sm:px-10 md:py-20 lg:px-16"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
 

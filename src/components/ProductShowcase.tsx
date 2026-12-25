@@ -260,7 +260,7 @@ export default function ProductShowcase() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden bg-[#030912] px-5 py-4 sm:px-8 lg:px-12 lg:py-8"
+      className="relative overflow-hidden bg-[#12161B] px-5 py-4 sm:px-8 lg:px-12 lg:py-8"
     >
       <div className="relative z-10 mx-auto max-w-7xl">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:py-8">

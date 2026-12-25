@@ -5,6 +5,9 @@ import {
   FaWhatsapp,
 } from "react-icons/fa6";
 
+// import { Button } from "./ui/button";
+// import { Input } from "./ui/input";
+
 const navigation = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
@@ -49,7 +52,7 @@ const socials = [
 export default function Footer() {
   return (
     <footer
-      className="relative isolate w-full overflow-hidden bg-[#030912] text-white"
+      className="relative isolate w-full overflow-hidden bg-[#12161B] text-white"
     >
       <div
         aria-hidden="true"
@@ -74,7 +77,7 @@ export default function Footer() {
           <div>
             <h2 className="max-w-2xl text-2xl font-semibold leading-none tracking-[-0.045em] sm:text-3xl md:text-4xl">
               Building digital experiences that{" "}
-              <span className="text-[#FFC400]">
+              <span className="text-[#f8be20]">
                 move businesses forward.
               </span>
             </h2>
@@ -88,9 +91,9 @@ export default function Footer() {
             <div className="mt-12 max-w-2xl">
               <a
                 href="tel:+250780716326"
-                className="group flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-white/10 py-5 transition-colors hover:border-[#FFC400]/50"
+                className="group flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-white/10 py-5 transition-colors hover:border-[#f8be20]/50"
               >
-                <span className="w-24 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#FFC400]">
+                <span className="w-24 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#f8be20]">
                   Phone
                 </span>
 
@@ -102,7 +105,7 @@ export default function Footer() {
                   Call us directly
                 </span>
 
-                <span className="ml-auto text-lg text-white/40 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#FFC400]">
+                <span className="ml-auto text-lg text-white/40 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#f8be20]">
                   ↗
                 </span>
               </a>
@@ -111,7 +114,7 @@ export default function Footer() {
                 href="https://wa.me/250780716326"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-white/10 py-5 transition-colors hover:border-[#FFC400]/50"
+                className="group flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-white/10 py-5 transition-colors hover:border-[#f8be20]/50"
               >
                 <span className="w-24 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/45">
                   WhatsApp
@@ -125,14 +128,14 @@ export default function Footer() {
                   Quick response
                 </span>
 
-                <span className="ml-auto text-lg text-white/40 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#FFC400]">
+                <span className="ml-auto text-lg text-white/40 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#f8be20]">
                   ↗
                 </span>
               </a>
 
               <a
                 href="mailto:info@toplinkdigital.com"
-                className="group flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-white/10 py-5 transition-colors hover:border-[#FFC400]/50"
+                className="group flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-white/10 py-5 transition-colors hover:border-[#f8be20]/50"
               >
                 <span className="w-24 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/45">
                   Email
@@ -142,18 +145,26 @@ export default function Footer() {
                   info@toplinkdigital.com
                 </span>
 
-                <span className="ml-auto text-lg text-white/40 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#FFC400]">
+                <span className="ml-auto text-lg text-white/40 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#f8be20]">
                   ↗
                 </span>
               </a>
-
+              {/* <div className="grid grid-cols-2 mt-6">
+                <Button className="bg-[#f8be20] px-6 py-3 text-sm font-semibold text-black transition-colors hover:bg-[#e6b800] sm:text-base">
+                  Subscribe
+                </Button>
+                <Input 
+                  className="w-full border border-white/10 bg-[#0B1929] px-4 py-2 text-sm text-white/80 placeholder:text-white/40 focus:border-[#f8be20] focus:ring focus:ring-[#f8be20]/30 sm:text-base" 
+                  placeholder="Email"
+                />
+              </div> */}
             </div>
           </div>
 
           <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:gap-x-10">
 
             <div>
-              <h3 className="mb-7 text-xs font-semibold uppercase tracking-[0.16em] text-[#FFC400]">
+              <h3 className="mb-7 text-xs font-semibold uppercase tracking-[0.16em] text-[#f8be20]">
                 Explore
               </h3>
 
@@ -172,7 +183,7 @@ export default function Footer() {
             </div>
 
             <div>
-              <h3 className="mb-7 text-xs font-semibold uppercase tracking-[0.16em] text-[#FFC400]">
+              <h3 className="mb-7 text-xs font-semibold uppercase tracking-[0.16em] text-[#f8be20]">
                 What We Do
               </h3>
 
@@ -191,7 +202,7 @@ export default function Footer() {
             </div>
 
             <div className="col-span-2 sm:col-span-1">
-              <h3 className="mb-7 text-xs font-semibold uppercase tracking-[0.16em] text-[#FFC400]">
+              <h3 className="mb-7 text-xs font-semibold uppercase tracking-[0.16em] text-[#f8be20]">
                 Elsewhere
               </h3>
 
@@ -204,7 +215,7 @@ export default function Footer() {
                       rel="noopener noreferrer"
                       className="group flex w-fit items-center gap-3 text-sm text-white/60 transition-colors hover:text-white sm:text-xs"
                     >
-                      <Icon className="h-4 w-4 text-white/40 transition-colors group-hover:text-[#FFC400]" />
+                      <Icon className="h-4 w-4 text-white/40 transition-colors group-hover:text-[#f8be20]" />
                       {label}
                     </a>
                   </li>
@@ -235,9 +246,9 @@ export default function Footer() {
           <div className="flex flex-wrap items-center gap-4">
             <a
               href="#top"
-              className="group flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-5 py-2.5 text-xs font-semibold tracking-wider text-white/80 transition-colors hover:border-[#FFC400]/50 hover:text-[#FFC400]"
+              className="group flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-5 py-2.5 text-xs font-semibold tracking-wider text-white/80 transition-colors hover:border-[#f8be20]/50 hover:text-[#f8be20]"
             >
-              <span className="text-[#FFC400] transition-transform group-hover:-translate-y-1">
+              <span className="text-[#f8be20] transition-transform group-hover:-translate-y-1">
                 ↑
               </span>
               Back to top

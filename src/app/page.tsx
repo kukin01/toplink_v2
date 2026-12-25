@@ -95,7 +95,7 @@ const EastAfricaMap = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="h-full w-full bg-[#030912]" />
+      <div className="h-full w-full bg-[#12161B]" />
     ),
   }
 );
@@ -234,7 +234,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute inset-0 z-[5] flex items-center px-5 sm:px-8 lg:px-12 bg-gradient-to-r from-[#030912] via-[#030912]/90 via-40% to-transparent to-75%">
+        <div className="absolute inset-0 z-[5] flex items-center px-5 sm:px-8 lg:px-12 bg-gradient-to-r from-[#12161B] via-[#12161B]/90 via-40% to-transparent to-75%">
           <div className="mx-auto w-full max-w-6xl">
             <div className="max-w-[740px]">
               <RotatingHeadline />
@@ -271,7 +271,7 @@ export default function Home() {
           </div>
         </div>
         <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 sm:bottom-16 sm:right-10 sm:bottom-16 lg:right-16">
-          <div className="flex items-center rounded-full border border-[#f8be20]/35 bg-[#030912]/80 px-4 py-2 shadow-[0_4px_20px_rgba(0,0,0,0.25)] backdrop-blur-md">
+          <div className="flex items-center rounded-full border border-[#f8be20]/35 bg-[#12161B]/80 px-4 py-2 shadow-[0_4px_20px_rgba(0,0,0,0.25)] backdrop-blur-md">
             <span className="text-sm font-semibold text-white tracking-wide">
               Kigali, Rwanda
             </span>
@@ -308,7 +308,7 @@ export default function Home() {
 
           <Link
             href="/about"
-            className="about-item rounded-full bg-[#030912] px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#061321]"
+            className="about-item rounded-full bg-[#12161B] px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#061321]"
           >
             Discover more
           </Link>

@@ -76,7 +76,7 @@ export default function PricingSection() {
           {plans.map((plan) => (
             <article
               key={plan.name}
-              className="flex h-full rounded-2xl flex-col border border-[#1B354D] bg-[#030912] p-3 text-white"
+              className="flex h-full rounded-2xl flex-col border border-[#1B354D] bg-[#12161B] p-3 text-white"
             >
               <div className="rounded-2xl bg-white/10 p-6">
                 <div className="flex items-baseline justify-between gap-3">

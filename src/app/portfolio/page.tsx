@@ -292,7 +292,7 @@ export default function PortfolioPage() {
                           }`}
                         />
 
-                        <div className="absolute inset-0 bg-[#030912]/0 transition-colors duration-500 group-hover:bg-[#030912]/10" />
+                        <div className="absolute inset-0 bg-[#12161B]/0 transition-colors duration-500 group-hover:bg-[#12161B]/10" />
 
                         <div className="absolute bottom-5 right-5 flex h-11 w-11 translate-y-3 items-center justify-center rounded-full bg-white text-[#030912] opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
                           <ArrowUpRight size={21} />

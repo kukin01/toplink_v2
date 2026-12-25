@@ -329,7 +329,7 @@ export default function ServicesPage() {
                 className="service-card grid items-start gap-10 lg:grid-cols-2 lg:gap-20"
               >
                 <div
-                  className={`service-image group relative overflow-hidden rounded-[28px] bg-[#030912] ${
+                  className={`service-image group relative overflow-hidden rounded-[28px] bg-[#12161B] ${
                     index % 2 !== 0 ? "lg:order-2" : ""
                   }`}
                 >

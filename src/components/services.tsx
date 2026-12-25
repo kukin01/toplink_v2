@@ -86,7 +86,7 @@ export default function Services() {
     <section
       ref={container}
       id="services"
-      className="relative z-10 flex w-full flex-col items-center justify-center overflow-hidden bg-[#030912] px-6 py-10 text-white md:px-12 md:py-16"
+      className="relative z-10 flex w-full flex-col items-center justify-center overflow-hidden bg-[#12161B] px-6 py-10 text-white md:px-12 md:py-16"
     >
       <div className="relative z-10 mb-15 flex w-full flex-col justify-between gap-6 md:flex-row md:items-end md:gap-8">
         <div className="flex flex-col gap-0">
@@ -116,7 +116,7 @@ export default function Services() {
           >
             <div className="w-full items-center gap-3">
               <h3
-                className={`flex min-h-[64px] items-center gap-4 rounded-full border-2 border-[#1B354D] bg-[#061321]/90 px-6 py-3 font-karla text-base font-semibold text-white/95 md:text-xl ${
+                className={`flex min-h-[64px] items-center gap-4 rounded-full border-2 border-[#1B354D] bg-[#061321] px-6 py-3 font-karla text-base font-semibold text-white/95 md:text-xl ${
                   stat ? "shrink-0" : "w-full"
                 }`}
               >

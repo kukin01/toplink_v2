@@ -123,7 +123,7 @@ function ChoiceCard({
       aria-pressed={selected}
       className={`group flex w-full items-start justify-between gap-3 rounded-xl border p-4 text-left transition-all duration-200 ${
         selected
-          ? "border-[#030912] bg-[#030912] text-white shadow-md"
+          ? "border-[#12161B] bg-[#12161B] text-white shadow-md"
           : "border-[#1B354D]/25 bg-white text-gray-800 hover:border-[#1B354D] hover:bg-gray-50"
       }`}
     >
@@ -297,7 +297,7 @@ export default function ContactStepperModal({
       <DialogTrigger
         render={
           trigger ?? (
-            <Button className="bg-[#030912] px-7 py-6 text-white hover:bg-[#061321]">
+            <Button className="bg-[#12161B] px-7 py-6 text-white hover:bg-[#061321]">
               Start a project
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
@@ -348,7 +348,7 @@ export default function ContactStepperModal({
                     <div
                       className={`h-full rounded-full transition-all duration-300 ${
                         index < step
-                          ? "bg-[#030912]"
+                          ? "bg-[#12161B]"
                           : "bg-transparent"
                       }`}
                     />
@@ -673,7 +673,7 @@ export default function ContactStepperModal({
                   <Button
                     type="button"
                     onClick={handleNext}
-                    className="gap-2 bg-[#030912] px-6 text-white hover:bg-[#061321]"
+                    className="gap-2 bg-[#12161B] px-6 text-white hover:bg-[#061321]"
                   >
                     Continue
                     <ArrowRight size={16} />
@@ -683,7 +683,7 @@ export default function ContactStepperModal({
                     type="button"
                     onClick={handleSubmit}
                     disabled={isSubmitting}
-                    className="gap-2 bg-[#030912] px-6 text-white hover:bg-[#061321]"
+                    className="gap-2 bg-[#12161B] px-6 text-white hover:bg-[#061321]"
                   >
                     {isSubmitting ? "Submitting..." : "Submit inquiry"}
                     <ArrowRight size={16} />
@@ -694,7 +694,7 @@ export default function ContactStepperModal({
           </div>
         ) : (
           <div className="flex flex-col items-center px-6 py-16 text-center sm:px-12">
-            <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-[#030912]/10">
+            <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-[#12161B]/10">
               <CheckCircle2
                 size={40}
                 className="text-[#030912]"
@@ -717,7 +717,7 @@ export default function ContactStepperModal({
 
             <Button
               onClick={() => handleOpenChange(false)}
-              className="mt-8 bg-[#030912] px-8 text-white hover:bg-[#061321]"
+              className="mt-8 bg-[#12161B] px-8 text-white hover:bg-[#061321]"
             >
               Done
             </Button>

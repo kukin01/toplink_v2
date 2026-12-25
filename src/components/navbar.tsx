@@ -54,7 +54,7 @@ export default function Navbar() {
           className={`mx-auto flex max-w-7xl items-center justify-between rounded-full border px-4 py-3 transition-all gap-3 duration-500 sm:px-6 ${
             navSurface
               ? "border-[#1B354D] bg-[#061321]/80 shadow-xl shadow-black/20 backdrop-blur-2xl"
-              : "border-white/10 bg-[#030912]/10 backdrop-blur-md"
+              : "border-white/10 bg-[#12161B]/10 backdrop-blur-md"
           }`}
         >
           <Link
@@ -153,7 +153,7 @@ export default function Navbar() {
       </header>
 
       <div
-        className={`fixed inset-0 z-90 bg-[#030912]/95 px-6 pb-10 pt-28 backdrop-blur-2xl transition-all duration-500 md:hidden ${
+        className={`fixed inset-0 z-90 bg-[#12161B]/95 px-6 pb-10 pt-28 backdrop-blur-2xl transition-all duration-500 md:hidden ${
           menuOpen
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-4 opacity-0"
