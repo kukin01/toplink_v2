@@ -308,7 +308,7 @@ export default function ServicesPage() {
                 trigger={
                   <button
                     type="button"
-                    className="mt-9 inline-flex items-center gap-3 rounded-full border border-[#1B354D] bg-[#FFC400] px-7 py-4 text-sm font-semibold text-[#030912] transition hover:bg-[#E5AD00]"
+                    className="mt-9 inline-flex items-center gap-3 rounded-full border border-[#1B354D] bg-[#f8be20] px-7 py-4 text-sm font-semibold text-[#030912] transition hover:bg-[#E5AD00]"
                   >
                     Let's work together
                     <ArrowUpRight size={18} />

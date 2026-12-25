@@ -49,7 +49,7 @@ export default function FAQ() {
                 className="mt-5 inline-flex items-center gap-3 rounded-full bg-[#030912] px-7 py-3 font-karla text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-[#061321]"
               >
                 Talk to us
-                <span className="text-[#FFC400]">↗</span>
+                <span className="text-[#f8be20]">↗</span>
               </button>
             }
           />

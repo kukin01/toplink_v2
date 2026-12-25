@@ -188,7 +188,7 @@ export default function PortfolioPage() {
             <h1 className="max-w-3xl font-karla text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
               Ideas brought
               <br />
-              to <span className="text-[#FFC400]">life.</span>
+              to <span className="text-[#f8be20]">life.</span>
             </h1>
 
             <p className="max-w-md font-inter text-sm leading-8 text-[#030912]/65 md:justify-self-end md:text-base">

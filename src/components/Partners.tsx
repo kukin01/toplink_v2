@@ -24,7 +24,7 @@ function PartnerRow({ reverse = false }: { reverse?: boolean }) {
           <div
             key={copy}
             aria-hidden={copy === 1}
-            className="flex shrink-0 flex-nowrap bg-[#12161B] items-center gap-0 pr-0"
+            className="flex shrink-0 flex-nowrap items-center gap-0 pr-0"
           >
             {partners.map((partner) => (
               <div
@@ -51,7 +51,7 @@ function PartnerRow({ reverse = false }: { reverse?: boolean }) {
 
 export default function Partners() {
   return (
-    <section className="w-full overflow-hidden bg-white mb-15">
+    <section className="w-full overflow-hidden mb-15">
       <div className="mx-auto mb-10 max-w-7xl px-6 pt-7 text-center">
         <h2 className="font-karla text-4xl font-bold tracking-tight text-[#030912] md:text-6xl">
           Meet our <span className="text-[#f8be20]">Partners</span>

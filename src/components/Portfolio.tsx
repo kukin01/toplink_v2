@@ -111,7 +111,7 @@ export default function Portfolio() {
           <div>
 
             <h2 className="font-karla text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
-              Our recent <span className="text-[#FFC400]">works</span>
+              Our recent <span className="text-[#f8be20]">works</span>
             </h2>
           </div>
 
@@ -143,7 +143,7 @@ export default function Portfolio() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#030912] via-[#030912]/65 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 z-10 p-5 sm:p-8 md:p-10 lg:p-12">
               <div className="max-w-2xl">
-                <p className="mb-3 font-inter text-xs font-bold tracking-[0.2em] text-[#FFC400]">
+                <p className="mb-3 font-inter text-xs font-bold tracking-[0.2em] text-[#f8be20]">
                   {project.category}
                 </p>
           
@@ -157,7 +157,7 @@ export default function Portfolio() {
           
                 <Link
                   href="/portfolio"
-                  className="group inline-flex w-fit items-center gap-3 border-b border-white/50 pb-2 font-karla text-base font-bold text-white transition-colors duration-300 hover:border-[#FFC400] hover:text-[#FFC400]"
+                  className="group inline-flex w-fit items-center gap-3 border-b border-white/50 pb-2 font-karla text-base font-bold text-white transition-colors duration-300 hover:border-[#f8be20] hover:text-[#f8be20]"
                 >
                   Explore More
           
@@ -175,7 +175,7 @@ export default function Portfolio() {
         <div className="mt-12 flex justify-center md:mt-14">
           <Link
             href="/portfolio"
-            className="group inline-flex items-center gap-3 rounded-full border border-[#1B354D] px-7 py-3.5 font-karla text-base font-semibold text-white transition-all duration-300 hover:border-[#FFC400] hover:bg-[#FFC400] hover:text-[#030912]"
+            className="group inline-flex items-center gap-3 rounded-full border border-[#1B354D] px-7 py-3.5 font-karla text-base font-semibold text-white transition-all duration-300 hover:border-[#f8be20] hover:bg-[#f8be20] hover:text-[#030912]"
           >
             View All Projects
 

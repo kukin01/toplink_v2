@@ -18,7 +18,7 @@ type Position = {
   color: string;
 };
 
-const colors = ["#FFC400", "#E5AD00", "#FFF4D6"];
+const colors = ["#f8be20", "#E5AD00", "#FFF4D6"];
 
 const arcs: Omit<Position, "color">[] = [
   { order: 1, startLat: -19.885592, startLng: -43.951191, endLat: -22.9068, endLng: -43.1729, arcAlt: 0.1 },
@@ -72,14 +72,14 @@ const globeConfig = {
   pointSize: 4,
   globeColor: "#061321",
   showAtmosphere: true,
-  atmosphereColor: "#FFC400",
+  atmosphereColor: "#f8be20",
   atmosphereAltitude: 0.2,
   emissive: "#062056",
   emissiveIntensity: 0.1,
   shininess: 1.5,
   polygonColor: "rgba(255,255,255,0.7)",
   ambientLight: "#C99516",
-  directionalLeftLight: "#FFC400",
+  directionalLeftLight: "#f8be20",
   directionalTopLight: "#FFFFFF",
   pointLight: "#ffffff",
   arcTime: 2000,

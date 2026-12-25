@@ -45,7 +45,7 @@ export default function ChooseUs() {
           </h2>
 
           <div className="mt-12 flex items-end gap-5 lg:mt-20">
-            <span className="font-karla text-6xl font-bold leading-none text-[#FFC400] sm:text-7xl">
+            <span className="font-karla text-6xl font-bold leading-none text-[#f8be20] sm:text-7xl">
               7+
             </span>
 
@@ -70,7 +70,7 @@ export default function ChooseUs() {
 
           <Link
             href="/about"
-            className="mt-8 inline-flex items-center gap-3 font-karla text-base font-semibold text-[#FFC400] transition-colors hover:text-white"
+            className="mt-8 inline-flex items-center gap-3 font-karla text-base font-semibold text-[#f8be20] transition-colors hover:text-white"
           >
             More about us
             <ArrowUpRight size={19} />

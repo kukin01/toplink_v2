@@ -44,7 +44,7 @@ function KigaliMarker() {
             <svg viewBox="0 0 24 24" fill="none">
                 <path
                   d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
-                  fill="#FFC400"
+                  fill="#f8be20"
                   stroke="#FFF1B8"
                   stroke-width="1.2"
                 />
@@ -65,10 +65,10 @@ function KigaliMarker() {
         center={[-1.9441, 30.0619]}
         radius={18000}
         pathOptions={{
-          color: "#FFC400",
+          color: "#f8be20",
           weight: 1,
           opacity: 0.65,
-          fillColor: "#FFC400",
+          fillColor: "#f8be20",
           fillOpacity: 0.07,
         }}
       /> */}
@@ -137,10 +137,10 @@ export default function EastAfricaMap({ onReady }: EastAfricaMapProps) {
           <GeoJSON
             data={rwandaData}
             style={{
-              color:"#FFC400",
+              color:"#f8be20",
               weight: 0.5,
               opacity: 1,
-              fillColor: "#FFC400",
+              fillColor: "#f8be20",
               fillOpacity: 0.12
             }}
           />

@@ -61,7 +61,7 @@ export default function PricingSection() {
               className="relative inline-flex h-7 w-12 shrink-0 bg-[#12161B] cursor-pointer items-center rounded-full p-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#030912]"
             >
               <span
-                className={`h-5 w-5 rounded-full bg-[#FFC400] transition-transform ${
+                className={`h-5 w-5 rounded-full bg-[#f8be20] transition-transform ${
                   isYearly ? "translate-x-5" : "translate-x-0"
                 }`}
               />
@@ -100,7 +100,7 @@ export default function PricingSection() {
               <div className="px-3 pt-5">
                 <ContactStepperModal
                   trigger={
-                    <Button className="w-full rounded-lg bg-[#FFC400] px-5 py-3 font-karla text-sm font-bold uppercase tracking-wide text-[#030912] transition-colors hover:bg-[#E5AD00]">
+                    <Button className="w-full rounded-lg bg-[#f8be20] px-5 py-3 font-karla text-sm font-bold uppercase tracking-wide text-[#030912] transition-colors hover:bg-[#E5AD00]">
                       Get started
                     </Button>
                   }

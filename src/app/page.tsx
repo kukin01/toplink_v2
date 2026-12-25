@@ -82,7 +82,7 @@ function RotatingHeadline() {
       Amplifying <span className="block">your brand</span> with{" "}
       <span
         ref={wordRef}
-        className="text-[#FFC400]"
+        className="text-[#f8be20]"
       >
         {serviceWords[activeIndex]}
       </span>
@@ -247,7 +247,7 @@ export default function Home() {
                   trigger={
                     <button
                       type="button"
-                      className="group flex items-center gap-2 rounded-full bg-[#FFC400] px-5 py-2.5 text-sm font-bold text-[#030912] cursor-pointer"
+                      className="group flex items-center gap-2 rounded-full bg-[#f8be20] px-5 py-2.5 text-sm font-bold text-[#030912] cursor-pointer"
                     >
                       Start a project
 
@@ -258,7 +258,7 @@ export default function Home() {
 
                 <Link
                   href="/services"
-                  className="group flex items-center gap-3 text-sm font-semibold text-white/75 transition-colors hover:text-[#FFC400]"
+                  className="group flex items-center gap-3 text-sm font-semibold text-white/75 transition-colors hover:text-[#f8be20]"
                 >
                   Explore our services
 
@@ -271,7 +271,7 @@ export default function Home() {
           </div>
         </div>
         <div className="kigali-map-copy pointer-events-none absolute bottom-12 right-6 z-10 sm:bottom-16 sm:right-10 sm:bottom-16 lg:right-16">
-          <div className="flex items-center rounded-full border border-[#FFC400]/35 bg-[#030912]/80 px-4 py-2 shadow-[0_4px_20px_rgba(0,0,0,0.25)] backdrop-blur-md">
+          <div className="flex items-center rounded-full border border-[#f8be20]/35 bg-[#030912]/80 px-4 py-2 shadow-[0_4px_20px_rgba(0,0,0,0.25)] backdrop-blur-md">
             <span className="text-sm font-semibold text-white tracking-wide">
               Kigali, Rwanda
             </span>
@@ -281,7 +281,7 @@ export default function Home() {
           <Link
             href="/portfolio"
             aria-label="Explore our work"
-            className="float-button group flex h-12 w-12 items-center justify-start gap-5 overflow-hidden rounded-full border border-[#FFC400] bg-white/10 px-3 text-sm font-bold uppercase tracking-wide text-white shadow-[0_12px_30px_rgba(0,0,0,0.25),0_0_20px_rgba(255,196,0,0.8)] backdrop-blur-md transition-[width,background-color,border-color] duration-300 hover:w-48 hover:border-white/50 hover:bg-white/20 focus-visible:w-48 focus-visible:border-white/50 focus-visible:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            className="float-button group flex h-12 w-12 items-center justify-start gap-5 overflow-hidden rounded-full border border-[#f8be20] bg-white/10 px-3 text-sm font-bold uppercase tracking-wide text-white shadow-[0_12px_30px_rgba(0,0,0,0.25),0_0_20px_rgba(255,196,0,0.8)] backdrop-blur-md transition-[width,background-color,border-color] duration-300 hover:w-48 hover:border-white/50 hover:bg-white/20 focus-visible:w-48 focus-visible:border-white/50 focus-visible:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             <BriefcaseBusiness
               aria-hidden="true"
@@ -296,7 +296,7 @@ export default function Home() {
       </section>
       <div className="about grid w-full grid-cols-1 gap-8 bg-white p-6 md:grid-cols-2 md:gap-12 md:px-12 md:py-14">
         <h2 className="about-title max-w-2xl text-2xl font-bold leading-none tracking-tight text-[#030912] md:text-5xl">
-          Your brand needs a <span className="text-[#FFC400]">voice</span> let us amplify your message.
+          Your brand needs a <span className="text-[#f8be20]">voice</span> let us amplify your message.
         </h2>
 
         <div className="flex max-w-xl flex-col items-start gap-6">

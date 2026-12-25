@@ -91,17 +91,17 @@ export default function Services() {
       <div className="relative z-10 mb-15 flex w-full flex-col justify-between gap-6 md:flex-row md:items-end md:gap-8">
         <div className="flex flex-col gap-0">
           <h2 className="max-w-md font-karla text-white text-4xl font-bold md:text-5xl">
-            DIGITAL SOLUTIONS WE <span className="text-[#FFC400]" >OFFER</span>
+            DIGITAL SOLUTIONS WE <span className="text-[#f8be20]" >OFFER</span>
           </h2>
         </div>
         <div className="flex max-w-sm flex-col items-start gap-5 ">
-          <p className="font-karla text-white/80 border-l-2 border-[#FFC400] px-4">
+          <p className="font-karla text-white/80 border-l-2 border-[#f8be20] px-4">
             From brand identity to web development and marketing, we help
             businesses grow with a full suite of digital services.
           </p>
           <Link
             href="/services"
-            className="inline-flex items-center justify-center rounded-full bg-[#FFC400] px-6 py-3 font-karla text-md font-bold tracking-wide text-[#030912] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFC400] hover:bg-[#E5AD00]"
+            className="inline-flex items-center justify-center rounded-full bg-[#f8be20] px-6 py-3 font-karla text-md font-bold tracking-wide text-[#030912] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f8be20] hover:bg-[#E5AD00]"
           >
             All services
           </Link>
@@ -112,7 +112,7 @@ export default function Services() {
           <Link
             key={service}
             href="/services"
-            className="service-card flex min-h-48 w-full flex-col items-start gap-5 rounded-3xl p-6 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
+            className="service-card flex min-h-48 w-full flex-col items-start gap-5 rounded-3xl p-6 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f8be20]"
           >
             <div className="w-full items-center gap-3">
               <h3
@@ -127,7 +127,7 @@ export default function Services() {
                     <Icon
                       size={25}
                       strokeWidth={1.8}
-                      className="shrink-0 text-[#FFC400]"
+                      className="shrink-0 text-[#f8be20]"
                     />
                   ) : null;
                 })()}

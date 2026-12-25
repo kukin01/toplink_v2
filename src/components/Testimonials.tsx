@@ -72,7 +72,7 @@ function TestimonialCard({
   const isLong = testimonial.review.length > 100;
 
   return (
-    <article className="group flex h-[290px] w-[300px] shrink-0 flex-col rounded-xl border border-white/15 bg-white/[0.025] p-6 transition-colors duration-500 hover:border-[#FFC400]/60 hover:bg-white/[0.045] sm:w-[350px] sm:p-7">
+    <article className="group flex h-[290px] w-[300px] shrink-0 flex-col rounded-xl border border-white/15 bg-white/[0.025] p-6 transition-colors duration-500 hover:border-[#f8be20]/60 hover:bg-white/[0.045] sm:w-[350px] sm:p-7">
 
       <div className="mb-5 flex shrink-0 items-center justify-between">
         <div
@@ -83,7 +83,7 @@ function TestimonialCard({
             <Star
               key={index}
               viewBox="0 0 24 24"
-              className="h-4 w-4 shrink-0 text-[#FFC400] fill-[#FFC400]"
+              className="h-4 w-4 shrink-0 text-[#f8be20] fill-[#f8be20]"
               strokeWidth={1.5}
               aria-hidden="true"
             />
@@ -91,7 +91,7 @@ function TestimonialCard({
         </div>
 
         <Quote
-          className="h-7 w-7 fill-[#FFC400] text-[#FFC400]"
+          className="h-7 w-7 fill-[#f8be20] text-[#f8be20]"
           strokeWidth={1.5}
         />
       </div>
@@ -111,7 +111,7 @@ function TestimonialCard({
           <button
             type="button"
             onClick={() => setExpanded((prev) => !prev)}
-            className="mt-2 text-xs font-semibold uppercase tracking-wider text-[#FFC400] transition-colors hover:text-white focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
+            className="mt-2 text-xs font-semibold uppercase tracking-wider text-[#f8be20] transition-colors hover:text-white focus-visible:outline-offset-4 focus-visible:outline-[#f8be20]"
             aria-expanded={expanded}
           >
             {expanded ? "Read less −" : "Read more +"}
@@ -141,7 +141,7 @@ export default function Testimonials() {
       <div className="mx-auto mb-14 max-w-7xl px-5 sm:px-8 md:mb-20 md:px-12">
         <h2 className="text-4xl font-bold uppercase leading-[0.95] tracking-[-0.06em] sm:text-5xl md:text-7xl">
           What our{" "}
-          <span className="text-[#FFC400]">clients</span>
+          <span className="text-[#f8be20]">clients</span>
           <br />
           say about us.
         </h2>

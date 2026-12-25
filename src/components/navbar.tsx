@@ -95,14 +95,14 @@ export default function Navbar() {
                     tabIndex={menuOpen ? 0 : -1}
                     className={`relative whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-medium transition-colors duration-300 ${
                       active
-                        ? "text-[#FFC400]"
+                        ? "text-[#f8be20]"
                         : "text-white/75 hover:text-white"
                     }`}
                   >
                     {link.label}
           
                     {active && (
-                      <span className="absolute bottom-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-[#FFC400]" />
+                      <span className="absolute bottom-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-[#f8be20]" />
                     )}
                   </Link>
                 );
@@ -114,7 +114,7 @@ export default function Navbar() {
               onClick={() => setMenuOpen(!menuOpen)}
               aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={menuOpen}
-              className="relative z-10 inline-flex h-11 items-center justify-center gap-2.5 rounded-full border border-[#1B354D] bg-[#0D2238] px-5 text-white transition-all duration-300 hover:border-[#FFC400]/50 hover:text-[#FFC400]"
+              className="relative z-10 inline-flex h-11 items-center justify-center gap-2.5 rounded-full border border-[#1B354D] bg-[#0D2238] px-5 text-white transition-all duration-300 hover:border-[#f8be20]/50 hover:text-[#f8be20]"
             >
               <span className="flex h-5 w-5 items-center justify-center">
                 {menuOpen ? <X size={19} strokeWidth={1.8} /> : <Menu size={19} strokeWidth={1.8} />}
@@ -132,7 +132,7 @@ export default function Navbar() {
             trigger={
               <button
                 type="button"
-                className="hidden items-center gap-2 rounded-full bg-[#FFC400] px-5 py-2.5 text-sm font-bold text-[#030912] transition-all duration-300 hover:bg-[#E5AD00] hover:shadow-[0_0_22px_rgba(229,173,0,0.18)] md:inline-flex"
+                className="hidden items-center gap-2 rounded-full bg-[#f8be20] px-5 py-2.5 text-sm font-bold text-[#030912] transition-all duration-300 hover:bg-[#E5AD00] hover:shadow-[0_0_22px_rgba(229,173,0,0.18)] md:inline-flex"
               >
                 Let's talk
                 <ArrowUpRight size={16} />
@@ -145,7 +145,7 @@ export default function Navbar() {
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
-            className="relative z-120 flex h-10 w-10 items-center justify-center rounded-full border border-[#1B354D] bg-[#0D2238] text-white transition-colors hover:text-[#FFC400] md:hidden"
+            className="relative z-120 flex h-10 w-10 items-center justify-center rounded-full border border-[#1B354D] bg-[#0D2238] text-white transition-colors hover:text-[#f8be20] md:hidden"
           >
             {menuOpen ? <X size={21} /> : <Menu size={21} />}
           </button>
@@ -184,8 +184,8 @@ export default function Navbar() {
                     <span
                       className={`font-karla text-xl font-semibold transition-colors ${
                         active
-                          ? "text-[#FFC400]"
-                          : "text-white group-hover:text-[#FFC400]"
+                          ? "text-[#f8be20]"
+                          : "text-white group-hover:text-[#f8be20]"
                       }`}
                     >
                       {link.label}
@@ -208,7 +208,7 @@ export default function Navbar() {
                   type="button"
                   onClick={() => setMenuOpen(false)}
                   tabIndex={menuOpen ? 0 : -1}
-                  className="flex w-full items-center justify-center gap-3 rounded-full bg-[#FFC400] px-6 py-4 font-bold text-[#030912] transition-colors hover:bg-[#E5AD00]"
+                  className="flex w-full items-center justify-center gap-3 rounded-full bg-[#f8be20] px-6 py-4 font-bold text-[#030912] transition-colors hover:bg-[#E5AD00]"
                 >
                   Start a project
                   <ArrowUpRight size={19} />

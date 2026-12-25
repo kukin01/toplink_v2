@@ -143,7 +143,7 @@ export default function WavesBackground() {
             C1050 695 1180 585 1320 520
             C1430 470 1530 450 1700 440"
           pathLength="1000"
-          stroke="#FFC400"
+          stroke="#f8be20"
           strokeWidth="16"
           strokeLinecap="round"
           opacity="0.9"
